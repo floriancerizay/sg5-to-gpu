@@ -59,7 +59,11 @@ Pour chaque symbole de la bibliothèque de styles QGIS du domaine (`PLU/QGIS/PLU
 
 **Pictos natifs** (`wkt_marks.py`) : un picto ponctuel (`PointSymbolizer`, dont le picto de début de ligne) devient une marque `wkt://` : tracé du SVG aplati, couleurs des paramètres de l’URL, aucune image à charger. Les pictos le long des lignes (`GraphicStroke`) et les tuiles de trame restent des SVG.
 
-**Étiquettes** : aucune n’est produite. Le style XML n’a que des formats de texte (apparence : police, taille, couleurs, halo), sans réglage d’étiquette (champ, placement) ; les `.lyrx` ne sont pas lus. Chaque format de texte est signalé sur le code correspondant (`ZONE_U_001_txt` pour `ZONE_U_001_ge` et `_pe`), les formats sans code dans l’encadré de la planche.
+**Étiquettes** : réglage par défaut. Le style XML n’a que des formats de texte (apparence : police, taille, couleurs, halo), sans réglage d’étiquette (`<labelsettings>` vide) ; les `.lyrx` ne sont pas lus. Un code qui a un format de texte (`ZONE_U_001_txt` pour `ZONE_U_001_ge` et `_pe`) reçoit un `TextSymbolizer` de ce format, avec :
+- champ : `libelle` pour les zones (spécification : « le libellé de zone est inscrit en étiquette »), `txt` pour les prescriptions PSMV (`LABEL_FIELD` dans `convert_symbols.py`) ; `build_slds.py` le remplace par `typezone` dans les SLD « symboles » ;
+- placement selon la géométrie du symbole (`qgis2sld.text_symbolizer`) : surface, centré dans le polygone ; ligne, centré sur la ligne, dans son axe ; point, à droite du picto, centré en hauteur.
+
+Formats sans étiquette : ceux qui ne correspondent à aucun code (`ZONE_x_001_txt` PSMV, `planchecontact` PLU), et ceux dont le texte est invisible (`PSC-P_40-50_001_txt`, opacité nulle : signalé ⚠).
 
 **Codes absents du style XML** (5 en version 5a838ff : PSMV `PSC-S_26-01`, `PSC-L/P_97-00`, `PSC-L/P_97-01`) : symbole du code principal (`tt-00`, ou à défaut le premier code du type ; en SUP, un code de la même servitude). À défaut, aucun style.
 

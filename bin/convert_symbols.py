@@ -2,7 +2,9 @@
 """
 3. Bibliothèque de symboles GeoServer depuis le dépôt CNIG : un SLD par code, converti des symboles QGIS
 (bin/qgis2sld.py), puis complété par pattern_tiles (tuiles de trame, pictos de ligne), wkt_marks (pictos
-natifs). Pas d'étiquette : <labelsettings> du style XML est vide, seuls des formats de texte existent (signalés).
+natifs). Étiquettes : <labelsettings> du style XML est vide, seuls des formats de texte existent ; un code qui a un
+format de texte (ZONE_U_001_txt…) reçoit une étiquette à réglage par défaut (champ LABEL_FIELD, placement selon la
+géométrie : qgis2sld.text_symbolizer).
 
 Symboles : bibliothèque de styles QGIS du domaine (PLU/QGIS/PLU_CNIG.xml…), un symbole nommé par code ; les QML
 ne sont pas lus, ni le dossier SLD (SLD par code, SVG) : les pictos embarqués sont nommés d'après leur code.
@@ -48,7 +50,7 @@ from config import (
     write_json,
 )
 from pattern_tiles import stroke_graphics, synthesize
-from qgis2sld import Converter, ogc_conditions, props, qml_color
+from qgis2sld import Converter, ogc_conditions, props, qml_color, text_symbolizer
 from wkt_marks import native_marks
 
 DOMAINS = ("plu", "psmv", "sup")
@@ -60,16 +62,50 @@ def key_of(e):
     return f"{e['domain']}:{e['code']}"
 
 
-# --- Formats de texte du style XML (signalés : le XML n'a aucun réglage d'étiquette) -----------------
+# --- Étiquettes : formats de texte du style XML, réglage par défaut (le XML n'en donne aucun) --------
+
+# attribut affiché, par préfixe de code (standard CNIG) : libellé de zone, texte de la prescription
+LABEL_FIELD = {"ZONE_": "libelle", "PSC-": "txt"}
 
 
 @functools.cache
 def xml_text_formats(domain):
-    """Formats de texte du style XML d'un domaine → {nom (« ZONE_U_001_txt »…) : fichier}."""
+    """Formats de texte du style XML d'un domaine → {nom (« ZONE_U_001_txt »…) : élément <textformat>}."""
     rel = f"{domain.upper()}/QGIS/{domain.upper()}_CNIG.xml"
     if not (CNIG_DIR / rel).is_file():
         return {}
-    return {tf.get("name"): rel for tf in ET.parse(CNIG_DIR / rel).getroot().iterfind("textformats/textformat")}
+    return {tf.get("name"): tf for tf in ET.parse(CNIG_DIR / rel).getroot().iterfind("textformats/textformat")}
+
+
+def label_field(code):
+    return next((f for prefix, f in LABEL_FIELD.items() if code.startswith(prefix)), None)
+
+
+def marker_width(syms):
+    """Largeur du plus grand picto ponctuel (Graphic/Size des PointSymbolizer), en px."""
+    sizes = [
+        float(s.text)
+        for p in syms
+        if sld.local(p) == "PointSymbolizer"
+        for s in p.iter(f"{{{sld.NS_SLD}}}Size")
+        if (s.text or "").replace(".", "", 1).isdigit()
+    ]
+    return max(sizes, default=0.0)
+
+
+def default_label(entry, geometry, syms, notes):
+    """Étiquette d'un code qui a un format de texte dans le style XML : [TextSymbolizer], ou [] (format absent,
+    ou texte invisible : signalé dans notes)."""
+    name = text_format_name(entry["code"])
+    fmt = xml_text_formats(entry["domain"]).get(name)
+    field = label_field(entry["code"])
+    if fmt is None or field is None:
+        return []
+    style = fmt.find("text-style")
+    if float(style.get("textOpacity") or 1) == 0 or qml_color(style.get("textColor"))[1] == 0:
+        notes.append(f"⚠ format de texte {name} invisible (opacité du texte nulle) : pas d'étiquette")
+        return []
+    return [text_symbolizer(fmt, field, geometry, marker_width(syms))]
 
 
 def text_format_name(code):
@@ -112,7 +148,7 @@ def convert(index):
     svg_names = {}  # sha1 → nom des pictos embarqués déjà écrits (tous domaines)
     entries = {key_of(e): e for e in index["entries"]}
     result = {}
-    stats = {"tuiles": 0, "pictos de ligne": 0, "pictos natifs": 0}
+    stats = {"tuiles": 0, "pictos de ligne": 0, "pictos natifs": 0, "étiquettes": 0}
 
     def symbolizers(converter, symbol, notes, pitches):
         syms = converter.symbolizers(symbol, notes, pitches)
@@ -125,7 +161,9 @@ def convert(index):
     def add(key, symbol, converter, source, notes):
         pitches = {}
         syms = symbolizers(converter, symbol, notes, pitches)
-        result[key] = {**write_symbol(entries[key], syms, source), "notes": notes}
+        label = default_label(entries[key], symbol.get("type"), syms, notes)
+        stats["étiquettes"] += len(label)
+        result[key] = {**write_symbol(entries[key], syms + label, source), "notes": notes}
 
     for domain in DOMAINS:
         converter = Converter(SVG_DIR, domain, svg_names)
@@ -334,7 +372,7 @@ def origin_issues(entry, expected, ref_source):
 
 
 def style_issues(e, entry, source_file):
-    """Diagnostics sur le style produit : notes de conversion, pictogrammes, formats de texte, marques de police.
+    """Diagnostics sur le style produit : notes de conversion, pictogrammes, marques de police.
     source_file : fichier CNIG (style XML) d'où vient le symbole."""
     source = (source_file, "symbole QGIS converti") if source_file else None
     out = []
@@ -351,16 +389,6 @@ def style_issues(e, entry, source_file):
         for name in sorted(hrefs)
         if not name.startswith(("pat_", "rot_")) and not (SVG_DIR / name).is_file()
     )
-    fmt_name = text_format_name(e["code"])
-    if fmt_name in xml_text_formats(e["domain"]):
-        out.append(
-            issue(
-                f"ℹ réglage d'étiquette (champ, placement, échelles) absent de <labelsettings> du XML : seul le format "
-                f"de texte {fmt_name} (apparence) existe.",
-                (xml_text_formats(e["domain"])[fmt_name], f"<labelsettings> vide : réglage « {e['code']} » attendu"),
-                (xml_text_formats(e["domain"])[fmt_name], f"<textformats> : format {fmt_name} (police, taille, halo)"),
-            )
-        )
     for font, char in sorted(set(re.findall(r"ttf://([^#<]+)#(0x[0-9A-Fa-f]+)", text))):
         out.append(
             issue(

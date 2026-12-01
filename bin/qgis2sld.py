@@ -19,6 +19,8 @@ Couvre les couches présentes dans les styles CNIG, en reproduisant le rendu QGI
                       la taille QGIS est la largeur, la taille SLD la hauteur)
   FontMarker        → Mark ttf://Police#0xNN
   EllipseMarker     → SVG généré (rectangle, ellipse)
+  textformat        → TextSymbolizer (police, taille, couleur, halo du format de texte ; champ et placement
+                      par défaut, <labelsettings> étant vide : voir text_symbolizer)
 
 Conventions : Displacement en y vers le bas, comme QGIS (mesuré sur GeoServer : DisplacementY > 0 descend
 le picto, contrairement à la spécification SE) ; contours de polygone
@@ -39,7 +41,7 @@ from typing import ClassVar
 
 from lxml import etree
 
-from sld import NS_SLD, NS_XLINK
+from sld import NS_OGC, NS_SLD, NS_XLINK
 
 DPI = 90.714  # 0,28 mm/px : résolution de rendu GeoServer (et de la référence QGIS)
 UNIT = {"Point": DPI / 72, "MM": DPI / 25.4, "Pixel": 1.0, "Inch": DPI}
@@ -545,6 +547,70 @@ def hatch_graphic(lpf):
         _el(d, "DisplacementX", f"{disp[0]:.2f}")
         _el(d, "DisplacementY", f"{-disp[1]:.2f}")  # disp calculé y vers le haut ; GeoServer : y vers le bas
     return g
+
+
+# --- étiquettes ----------------------------------------------------------------------------------
+
+
+def _bold(ts):
+    """Gras d'un text-style QGIS : poids Qt5 (50 normal, 75 gras) ou Qt6 (400, 700), ou gras forcé."""
+    try:
+        w = int(ts.get("fontWeight") or 50)
+    except ValueError:
+        w = 50
+    return ts.get("forcedBold") == "1" or (w >= 600 if w > 99 else w >= 63)
+
+
+def text_symbolizer(text_format, prop, geometry, marker_px=0.0):
+    """TextSymbolizer d'un format de texte du style XML (<textformat> : police, taille, couleur, halo), avec un
+    réglage d'étiquette par défaut, le XML n'en donnant pas (<labelsettings> vide) : texte = attribut `prop`,
+    placement selon la géométrie du symbole (type QGIS) —
+      fill   : centré dans le polygone (point intérieur choisi par GeoServer) ;
+      line   : centré sur la ligne, dans son axe ;
+      marker : à droite du picto (marker_px : largeur du picto), centré en hauteur."""
+    ts = text_format.find("text-style")
+    sym = _el(None, "TextSymbolizer")
+    etree.SubElement(_el(sym, "Label"), f"{{{NS_OGC}}}PropertyName").text = prop
+
+    font = _el(sym, "Font")
+    _css(font, "font-family", ts.get("fontFamily") or "Arial")
+    if ts.get("fontItalic") == "1" or ts.get("forcedItalic") == "1":
+        _css(font, "font-style", "italic")
+    if _bold(ts):
+        _css(font, "font-weight", "bold")
+    _css(font, "font-size", _num(px(ts.get("fontSize") or 10, ts.get("fontSizeUnit") or "Point") or 10))
+
+    placement = _el(sym, "LabelPlacement")
+    if geometry == "line":
+        _el(_el(placement, "LinePlacement"), "PerpendicularOffset", "0")
+    else:
+        point = _el(placement, "PointPlacement")
+        anchor = _el(point, "AnchorPoint")
+        _el(anchor, "AnchorPointX", "0" if geometry == "marker" else "0.5")
+        _el(anchor, "AnchorPointY", "0.5")
+        if geometry == "marker":
+            d = _el(point, "Displacement")
+            _el(d, "DisplacementX", _num(marker_px / 2 + 2))
+            _el(d, "DisplacementY", "0")
+
+    buf = ts.find("text-buffer")
+    radius = px(buf.get("bufferSize"), buf.get("bufferSizeUnits")) if buf is not None else None
+    if buf is not None and buf.get("bufferDraw") == "1" and radius:
+        color, alpha = qml_color(buf.get("bufferColor"))
+        halo = _el(sym, "Halo")
+        _el(halo, "Radius", _num(radius))
+        fill = _el(halo, "Fill")
+        _css(fill, "fill", color or "#ffffff")
+        alpha *= float(buf.get("bufferOpacity") or 1)
+        if alpha < 1:
+            _css(fill, "fill-opacity", f"{alpha:.2f}")
+    color, alpha = qml_color(ts.get("textColor"))
+    fill = _el(sym, "Fill")
+    _css(fill, "fill", color or "#000000")
+    alpha *= float(ts.get("textOpacity") or 1)
+    if alpha < 1:
+        _css(fill, "fill-opacity", f"{alpha:.2f}")
+    return sym
 
 
 # --- règles d'un QML -----------------------------------------------------------------------------

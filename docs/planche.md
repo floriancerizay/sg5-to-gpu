@@ -24,6 +24,6 @@ Les codes sans symbole propre dans le style XML portent une pastille à côté d
 |-------|----------|
 | Code absent du style XML | rattaché au code principal (⚠) ; aucun style (⚠) |
 | Conversion | couche, picto ou marque QGIS non traduits ; motif presque jointif (picto qui déborde du pas, aussi sous QGIS) ; pictogramme manquant |
-| Étiquettes | réglage d’étiquette (champ, placement, échelles) absent de `<labelsettings>` du XML, seul un format de texte existe (ℹ) ; aucune étiquette produite |
+| Étiquettes | format de texte invisible (opacité nulle, ⚠) : pas d’étiquette. Les autres formats donnent une étiquette à réglage par défaut, non signalée (voir `docs/chaine.md`) |
 | Polices | marque de police hors trame, rendu dépendant des polices de GeoServer (ℹ) |
 | Rendu | écart au rendu QGIS > 6 (⚠, ajouté par `compare.py`, seulement sans autre « ⚠ » pour le code) ; fiche sans vignette dans le catalogue (ℹ) |

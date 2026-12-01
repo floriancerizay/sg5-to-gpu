@@ -552,7 +552,6 @@ def svg_summary(names):
 PROBLEM_TYPES = [
     ("no-style", "aucun style", "aucun style"),
     ("absent", "code absent du style XML CNIG, style d'un autre code", "absent du style XML"),
-    ("label", "étiquettes (formats de texte sans réglage)", ("étiquette", "format de texte")),
     ("render", "problème de rendu", ("non traduit", "presque jointif", "pictogramme", "écart au rendu QGIS")),
     ("font-mark", "marque de police", "marque de police"),
     ("no-plate", "sans vignette du catalogue", "pas de vignette"),

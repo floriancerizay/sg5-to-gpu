@@ -1,7 +1,7 @@
 # Propositions pour le dépôt DDU-SG5-SYMBOLISATION
 
 Actuellement, le dépôt ne suffit pas tout à fait, il faut aussi :
-- se passer d’étiquettes : le XML n’en donne ni le champ ni le placement
+- choisir le champ et le placement des étiquettes : le XML ne donne que leur apparence (formats de texte)
 - deviner le symbole de 5 codes PSMV absents du style XML
 - tenir une table des règles d’assiette SUP (`ref/sup_assiettes.csv` : quel code pour quel `typeass`)
 
@@ -30,7 +30,7 @@ Propositions :
 
 **2. Des étiquettes complètes.** 
 
-Le style XML n’a que des formats de texte (18 : `ZONE_U_001_txt`… Arial gras 14 pt, halo de 6 pt de la couleur de la zone ; 12 formats PSMV, dont les hauteurs `PSC-x_39-5x_001_txt`), mais leur section `<labelsettings>` est vide dans les trois fichiers : aucun réglage d’étiquette (champ ou expression affiché, placement, échelles d’affichage, nom du code), donc aucune étiquette n’est produite. Deux formats ne correspondent à aucun code (`ZONE_x_001_txt` PSMV, `planchecontact` PLU). Seuls les `.lyrx`, non lus, définissent des étiquettes complètes (zones PLU `_ge`), avec un halo de `AUc` noir contraire à la spécification et au catalogue.
+Le style XML n’a que des formats de texte (18 : `ZONE_U_001_txt`… Arial gras 14 pt, halo de 6 pt de la couleur de la zone ; 12 formats PSMV, dont les hauteurs `PSC-x_39-5x_001_txt`), mais leur section `<labelsettings>` est vide dans les trois fichiers : aucun réglage d’étiquette (champ ou expression affiché, placement, échelles d’affichage, nom du code) : sg5-to-gpu applique un réglage par défaut (`libelle` / `txt`, placement selon la géométrie). Le format `PSC-P_40-50_001_txt` a une opacité de texte nulle (`textOpacity="0"`) : étiquette invisible. Deux formats ne correspondent à aucun code (`ZONE_x_001_txt` PSMV, `planchecontact` PLU). Seuls les `.lyrx`, non lus, définissent des étiquettes complètes (zones PLU `_ge`), avec un halo de `AUc` noir contraire à la spécification et au catalogue.
 
 Proposition : des réglages d’étiquette complets (champ, format, placement) dans le XML, conformes à la spécification et au catalogue (le halo de 6 pt des formats XML est deux fois plus épais que celui du catalogue).
 

@@ -289,7 +289,7 @@ def detail_rules(styled, styles, tattr, sattr, out_name):
         for other in es[1:]:
             NOTES["Variantes écartées (classiques)"].append(f"{out_name} : {other['code']} (gardé : {first['code']})")
         by_type.setdefault(t, []).append(st)
-        syms = without_labels(symbolizers(styles[f"{first['domain']}:{first['code']}"]))
+        syms = symbolizers(styles[f"{first['domain']}:{first['code']}"])  # étiquette sur « txt » conservée
         classic.append(
             rule(f"{t}-{st}", first.get("label"), f"<ogc:And>{eq(tattr, t)}{eq(sattr, st)}</ogc:And>", syms, "detail")
         )
