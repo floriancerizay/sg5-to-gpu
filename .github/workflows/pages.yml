@@ -16,14 +16,13 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
-  deploy:
+  # Upload et déploiement dans deux jobs distincts : l'artefact est finalisé à la fin du job build,
+  # ce qui évite que deploy-pages le cherche avant que l'API d'artefacts ne le voie (« Found 0 artifact(s) »).
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - name: Page d'accueil = planche
@@ -33,5 +32,20 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: report
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
+    steps:
       - id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      # Seconde tentative si l'API d'artefacts était encore incohérente.
+      - if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+      - id: retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
