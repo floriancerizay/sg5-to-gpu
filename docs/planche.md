@@ -43,5 +43,5 @@ Les codes sans symbole propre dans le style XML portent une pastille à côté d
 | SLD | rendu GeoServer du SLD produit |
 | problème | problèmes du symbole d'origine, écart au rendu QGIS, écarts avec le validateur |
 
-Des lignes sont ajoutées pour les valeurs du validateur sans symbole dans le dépôt CNIG (« ⚠ dans le validateur GPU, absent du dépôt CNIG ») : types / sous-types, zones, secteurs, assiettes SUP. Une valeur du validateur sans symbole pour une géométrie seulement est signalée en remarque « ⚠ » de la fiche.
+Des lignes sont ajoutées pour les valeurs du validateur sans symbole dans le dépôt CNIG (« ⚠ dans le validateur GPU, absent du dépôt CNIG ») : types / sous-types, zones, secteurs, assiettes SUP. Une valeur du validateur sans symbole pour une géométrie seulement est signalée en remarque « ⚠ » de la fiche. Les types obsolètes (validés par les seules anciennes versions du standard) ont en plus une vignette dans la colonne des SLD : rendu des SLD classiques (`result/slds/classiques`) sur une entité du type, sous-type `00`, pour les géométries qu'admettent ces versions ; une vignette vide (« ⚠ ») signale un type qu'aucune règle ne dessine.
 

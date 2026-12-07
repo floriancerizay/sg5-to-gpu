@@ -206,9 +206,8 @@ def prod_rules(layer, covered_types, out_name):
         flt = sld.child(r, "Filter")
         branches = _branches(flt) if flt is not None else None
         if branches is None:
-            NOTES["Règles de production abandonnées"].append(
-                f"{out_name} : « {name} » (filtre d'exclusion, couvert par les replis CNIG)"
-            )
+            if _complex_rule(r, flt, type_attr, covered_types, out_name, name):
+                kept.append(sld.to_xml(r, 4))
             continue
         free = [b for b in branches if b.get(type_attr) not in covered_types]
         if not free:
@@ -228,6 +227,39 @@ def prod_rules(layer, covered_types, out_name):
             NOTES["Règles de production conservées"].append(f"{out_name} : « {name} »")
         kept.append(sld.to_xml(r, 4))
     return kept
+
+
+def _complex_rule(r, flt, type_attr, covered_types, out_name, name):
+    """Règle de production à filtre complexe, modifiée en place → True si elle est conservée :
+    - types testés par égalité et absents du CNIG : filtre d'origine restreint à ces types ;
+    - filtre fait des seules exclusions de types (« other ») : règle par défaut (ElseFilter), pour tout ce qu'aucune
+      autre règle ne dessine (types inconnus, types sans symbole pour cette géométrie) ;
+    - sinon abandonnée : ses types sont couverts par les règles et replis CNIG."""
+    tests = [
+        (sld.local(c), (sld.child(c, "PropertyName").text or "").strip(), (sld.child(c, "Literal").text or "").strip())
+        for c in flt.iter()
+        if sld.local(c) in ("PropertyIsEqualTo", "PropertyIsNotEqualTo")
+    ]
+    free = sorted({v for op, attr, v in tests if op == "PropertyIsEqualTo" and attr == type_attr} - set(covered_types))
+    if free:
+        types = "".join(eq(type_attr, t) for t in free)
+        new = ogc_filter(f"<ogc:And>{f'<ogc:Or>{types}</ogc:Or>' if len(free) > 1 else types}</ogc:And>")
+        new[0].append(copy.deepcopy(flt[0]))
+        r.replace(flt, new)
+        NOTES["Règles de production conservées"].append(
+            f"{out_name} : « {name} » réduite à {', '.join(free)} (filtre d'origine conservé)"
+        )
+        return True
+    if tests and all(op == "PropertyIsNotEqualTo" and attr == type_attr for op, attr, _ in tests):
+        r.replace(flt, etree.Element(f"{{{sld.NS_SLD}}}ElseFilter"))
+        NOTES["Règles de production conservées"].append(
+            f"{out_name} : « {name} » en règle par défaut (ElseFilter : ce qu'aucune autre règle ne dessine)"
+        )
+        return True
+    NOTES["Règles de production abandonnées"].append(
+        f"{out_name} : « {name} » (filtre d'exclusion, couvert par les replis CNIG)"
+    )
+    return False
 
 
 def ogc_filter(inner):

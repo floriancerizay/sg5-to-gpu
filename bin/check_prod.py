@@ -8,16 +8,24 @@ secteurs ; suptype / typeass), à quelques échelles. Une règle de production e
   - perdue      : au moins une entité / échelle n'est plus dessinée (listée) ;
   - sans objet  : aucune entité de l'univers ne la sélectionne.
 
+Les SLD de production sont lus à la révision git PROD_SLDS_REF du dépôt de PROD_SLDS_DIR (origin/main par défaut),
+pas dans l'arbre de travail, qui peut déjà contenir les SLD générés.
+
 Sortie : result/report/prod_coverage.json (+ résumé sur la sortie standard). Les SLD générés sont ceux de
 result/slds/classiques.
 """
 
+import io
+import subprocess
 import sys
+import tarfile
+import tempfile
+from pathlib import Path
 
 import validator
 
 import sld
-from config import PROD_SLDS_DIR, REPORT_DIR, SLDS_DIR, write_json
+from config import PROD_SLDS_DIR, PROD_SLDS_REF, REPORT_DIR, SLDS_DIR, write_json
 
 OUT = REPORT_DIR / "prod_coverage.json"
 SCALES = [500, 2000, 5000, 10000, 15000, 20000, 50000, 100000, 150000, 200000, 500000, 2000000]
@@ -84,6 +92,7 @@ def read_rules(path):
                     ((sld.child(r, "Name").text if sld.child(r, "Name") is not None else "") or "").split()
                 ),
                 "flt": compile_filter(node),
+                "else": sld.child(r, "ElseFilter") is not None,
                 "min": bound(r, "MinScaleDenominator", 0.0),
                 "max": bound(r, "MaxScaleDenominator", INF),
             }
@@ -138,7 +147,31 @@ def sup_pairs(path):
 
 
 def covered(entity, scale, rules):
-    return any(r["min"] <= scale < r["max"] and r["flt"](entity) for r in rules)
+    """Une règle par défaut (ElseFilter) active à cette échelle dessine ce qu'aucune autre ne sélectionne."""
+    return any(r["min"] <= scale < r["max"] and (r["else"] or r["flt"](entity)) for r in rules)
+
+
+def prod_dir(tmp):
+    """Dossier des SLD de production : PROD_SLDS_DIR à la révision PROD_SLDS_REF, extrait dans tmp ; l'arbre de
+    travail si PROD_SLDS_REF est vide ou si la révision est illisible (signalé)."""
+    if not PROD_SLDS_REF:
+        print(f"production : {PROD_SLDS_DIR} (arbre de travail)")
+        return PROD_SLDS_DIR
+    git = ["git", "-C", str(PROD_SLDS_DIR)]
+    try:
+        top = subprocess.run([*git, "rev-parse", "--show-toplevel"], check=True, capture_output=True, text=True)
+        rel = PROD_SLDS_DIR.resolve().relative_to(top.stdout.strip())
+        sha = subprocess.run(
+            [*git, "rev-parse", "--short", PROD_SLDS_REF], check=True, capture_output=True, text=True
+        ).stdout.strip()
+        archive = subprocess.run([*git, "archive", PROD_SLDS_REF, "."], check=True, capture_output=True).stdout
+    except (subprocess.CalledProcessError, ValueError) as e:
+        print(f"⚠ production : révision {PROD_SLDS_REF} illisible ({e}) — arbre de travail de {PROD_SLDS_DIR}")
+        return PROD_SLDS_DIR
+    with tarfile.open(fileobj=io.BytesIO(archive)) as tar:
+        tar.extractall(tmp, filter="data")
+    print(f"production : {rel} à la révision {PROD_SLDS_REF} ({sha})")
+    return Path(tmp)  # git archive depuis le sous-dossier : chemins relatifs à celui-ci
 
 
 def check(prod_path, gen_path, stem):
@@ -170,13 +203,16 @@ def check(prod_path, gen_path, stem):
 
 
 def main():
+    with tempfile.TemporaryDirectory() as tmp:
+        return run(prod_dir(tmp))
+
+
+def run(prod):
     report = {}
-    pairs = [
-        (p, SLDS_DIR / "classiques/notsup" / p.name, p.stem) for p in sorted((PROD_SLDS_DIR / "notsup").glob("*.sld"))
-    ]
+    pairs = [(p, SLDS_DIR / "classiques/notsup" / p.name, p.stem) for p in sorted((prod / "notsup").glob("*.sld"))]
     pairs += [
         (cat / "assiette_sup_s.sld", SLDS_DIR / "classiques/sup" / cat.name / "assiette_sup_s.sld", f"sup/{cat.name}")
-        for cat in sorted(p for p in (PROD_SLDS_DIR / "sup").iterdir() if p.is_dir())
+        for cat in sorted(p for p in (prod / "sup").iterdir() if p.is_dir())
     ]
     for prod_path, gen_path, stem in pairs:
         if not prod_path.is_file():

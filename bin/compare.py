@@ -30,6 +30,7 @@ from pathlib import Path
 from string import Template
 
 import numpy as np
+from lxml import etree
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 from scipy import ndimage
 
@@ -52,6 +53,7 @@ from config import (
     REPORT_DIR,
     ROOT,
     SCRIPT_DIR,
+    SLDS_DIR,
     SVG_DIR,
     SYMBOLS_DIR,
     read_json,
@@ -325,6 +327,64 @@ def _symbolizers(entry):
     return syms
 
 
+# --- types obsolètes ----------------------------------------------------------------------------
+
+DOMAIN_SUFFIX = {"plu": "du", "psmv": "psmv"}  # suffixe des SLD classiques par domaine
+GEOMS = ("surf", "lin", "pct")
+
+
+def obsolete_cells(name, cnig_entries):
+    """Types obsolètes sans symbole CNIG d'une section prescription / information →
+    [(type, configurations, géométries admises par ces configurations)], dans l'ordre des cellules de leur grille."""
+    domain, _, family = name.partition("_")
+    if domain not in DOMAIN_SUFFIX or family not in ("prescription", "info"):
+        return []
+    tattr = "typepsc" if family == "prescription" else "typeinf"
+    seen = {e["attrs"][tattr] for e in cnig_entries if e["domain"] == domain and e["layer"].startswith(family)}
+    out = []
+    for type_, configs in sorted(validator.obsolete_types(domain, family).items()):
+        if type_ in seen or type_ == "00":
+            continue
+        geoms = [
+            g
+            for g in GEOMS
+            if any(
+                type_only and any(t == type_ for t, _ in pairs)
+                for pairs, type_only, _ in validator.du_types(domain, family, g).values()
+            )
+        ]
+        out.append((type_, configs, geoms))
+    return out
+
+
+def obsolete_layers(sections, cnig_entries):
+    """Grille des types obsolètes : couche « obs_<domaine>_<famille>_<géométrie> » → lignes (type, sous-type 00),
+    une cellule par type ; les SLD classiques s'y appliquent (règles de production conservées)."""
+    layers = {}
+    for name in sections:
+        family = name.partition("_")[2]
+        tattr, sattr = ("typepsc", "stypepsc") if family == "prescription" else ("typeinf", "stypeinf")
+        for cell, (type_, _, geoms) in enumerate(obsolete_cells(name, cnig_entries)):
+            for g in geoms:
+                layers.setdefault(f"obs_{name}_{g}", []).append(
+                    {"code": type_, tattr: type_, sattr: "00", "cell": cell}
+                )
+    return layers
+
+
+def classic_style(layer):
+    """SLD classique (result/slds) de la couche d'une grille de types obsolètes, images servies depuis
+    GEOSERVER_CMP_IMG ; None si le SLD n'existe pas."""
+    _, domain, family, geom = layer.split("_")
+    path = SLDS_DIR / "classiques/notsup" / f"{family}_{geom}_{DOMAIN_SUFFIX[domain]}.sld"
+    if not path.is_file():
+        return None
+    doc = sld.parse(path)
+    for res in doc.iter(f"{{{sld.NS_SLD}}}OnlineResource"):
+        res.set(f"{{{sld.NS_XLINK}}}href", geoserver_href(res.get(f"{{{sld.NS_XLINK}}}href")))
+    return etree.tostring(doc, encoding="unicode")
+
+
 # --- GeoServer ----------------------------------------------------------------------------------
 
 
@@ -482,6 +542,15 @@ def tile(img, i, css="render", badge=""):
         f'<td class="{css}"><div class="t" style="background-image:url(img/{img});'
         f'background-position:-{col * TILE}px -{row * TILE}px">{badge}</div></td>'
     )
+
+
+def tile_blank(img, i):
+    """True si la portion i de l'image d'une section est vide (blanche) ou si l'image manque."""
+    if img is None:
+        return True
+    col, row = i % COLS, i // COLS
+    box = (col * TILE, row * TILE, (col + 1) * TILE, (row + 1) * TILE)
+    return Image.open(REPORT_DIR / "img" / img).convert("L").crop(box).getextrema()[0] >= 250
 
 
 SVG_KINDS = (  # préfixe → (singulier, pluriel)
@@ -781,18 +850,19 @@ def prod_titles(family):
     return out
 
 
-def validator_only_rows(name, cnig_entries):
-    """Lignes des valeurs du validateur sans symbole dans le dépôt CNIG pour la section → [(html, [messages])]."""
+def validator_only_rows(name, cnig_entries, images):
+    """Lignes des valeurs du validateur sans symbole dans le dépôt CNIG pour la section → [(html, [messages])].
+    Types obsolètes : vignette des SLD classiques (règle de production conservée) dans la colonne des SLD."""
     domain, _, family = name.partition("_")
     rows = []
 
-    def add(flt, label, configs, message="⚠ dans le validateur GPU, absent du dépôt CNIG"):
+    def add(flt, label, configs, message="⚠ dans le validateur GPU, absent du dépôt CNIG", render=NO_CELL):
         cfg = "".join(f"<div>{html.escape(c)}</div>" for c in sorted(configs))
         rows.append(
             (
                 f'<tr data-types="{problem_type(message)}" data-extra><td class="sym"><div class="na">—</div></td>'
                 f'<td class="lab">{html.escape(label)}</td><td class="flt">{html.escape(flt, quote=False)}</td>'
-                f'<td class="val">{cfg}</td>{NO_CELL * 3}'
+                f'<td class="val">{cfg}</td>{NO_CELL * 2}{render}'
                 f'<td class="pb"><ul>{_problem_html([{"text": message}])}</ul></td></tr>',
                 [message],
             )
@@ -807,16 +877,20 @@ def validator_only_rows(name, cnig_entries):
             if (type_, sub) not in have and type_ != "00":
                 add(f"{tattr} = '{type_}' AND {sattr} = '{sub}'", item["label"], item["configs"])
         titles = prod_titles(family)
-        seen = {e["attrs"][tattr] for e in layers if e["layer"].startswith(kind)}
-        for type_, configs in sorted(validator.obsolete_types(domain, kind).items()):
-            if type_ not in seen and type_ != "00":
-                add(
-                    f"{tattr} = '{type_}'",
-                    titles.get(type_, ""),
-                    configs,
-                    "ℹ type obsolète (anciennes versions du standard), sans symbole CNIG : conservé via la règle "
-                    "de production des SLD (données potentiellement concernées)",
-                )
+        image = images.get((name, "obsolete"))
+        for cell, (type_, configs, geoms) in enumerate(obsolete_cells(name, cnig_entries)):
+            drawn = f"vignette : SLD classiques, {', '.join(f'{g}.' for g in geoms)}"
+            add(
+                f"{tattr} = '{type_}'",
+                titles.get(type_, ""),
+                configs,
+                "⚠ type obsolète (anciennes versions du standard), sans symbole CNIG : aucune règle des SLD classiques "
+                f"ne le dessine ({drawn} : vide)"
+                if tile_blank(image, cell)
+                else "ℹ type obsolète (anciennes versions du standard), sans symbole CNIG : conservé via la règle "
+                f"de production des SLD (données potentiellement concernées ; {drawn})",
+                tile(image, cell),
+            )
     elif family == "zone_urba":
         have = {e["attrs"]["typezone"] for e in layers if e["layer"] == "zone_urba"}
         for value, configs in sorted(validator.values_catalog(validator.zone_types(domain)).items()):
@@ -986,7 +1060,7 @@ def write_html(sections, images, scores, sha):
             n_note += bool(found)
             for key in {problem_type(message) for message in found} | ({"any"} if found else set()):
                 type_counts[key] = type_counts.get(key, 0) + 1
-        for row, found in validator_only_rows(name, cnig_index["entries"]):
+        for row, found in validator_only_rows(name, cnig_index["entries"], images):
             rows.append(row)
             n_warn += 1
             n_note += 1
@@ -1038,7 +1112,8 @@ def main():
         keep = {layer for s in sections.values() for layer in s["layers"]}
         layers = {k: v for k, v in layers.items() if k in keep}
     size_of = {layer: s["n"] for s in sections.values() for layer in s["layers"]}
-    write_gpkg(layers)
+    obsolete = obsolete_layers(sections, read_json(CNIG_INDEX)["entries"])
+    write_gpkg(layers | obsolete)
     print(f"✅ {GPKG.relative_to(ROOT)} : {sum(map(len, layers.values()))} entités, {len(layers)} couches")
 
     styles = {}
@@ -1046,6 +1121,10 @@ def main():
         text = script_style(name, rows)
         if text:
             styles[f"script_{name}"] = text
+    for name in obsolete:
+        text = classic_style(name)
+        if text:
+            styles[f"classic_{name}"] = text
     install_resources()
     publish(styles)
     print(f"✅ GeoServer {GEOSERVER_CMP_WORKSPACE} : {len(styles)} styles")
@@ -1073,6 +1152,9 @@ def main():
                     "fonts": [str(FONTS_DIR)],
                 }
             )
+    for name, rows in obsolete.items():
+        if f"classic_{name}" in styles:
+            getmap(name, f"classic_{name}", *bbox(max(r["cell"] for r in rows) + 1), img_dir / f"obsolete_{name}.png")
     if jobs:
         jobs_file = REPORT_DIR / "qgis_jobs.json"
         write_json(jobs_file, jobs)
@@ -1091,6 +1173,10 @@ def main():
             out = img_dir / f"sec_{v}_{name}.png"
             if composite([img_dir / f"{v}_{layer}.png" for layer in sec["layers"]], out):
                 images[(name, v)] = out.name
+
+        out = img_dir / f"sec_obsolete_{name}.png"
+        if composite([img_dir / f"obsolete_obs_{name}_{g}.png" for g in GEOMS], out):
+            images[(name, "obsolete")] = out.name
 
     totals = write_html(sections, images, scores, (read_json(CNIG_INDEX).get("sha") or "")[:7])
     print(

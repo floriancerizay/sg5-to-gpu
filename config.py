@@ -36,6 +36,9 @@ FONTS_DIR = SOURCE_DIR / "fonts"  # polices des symboles et des étiquettes (ent
 SYMBOLS_DIR = WORK_DIR / "symbols"  # 3. diagnostics, 5. écarts au rendu QGIS
 SCRIPT_DIR = SYMBOLS_DIR / "script"  # 3. un SLD par code
 PROD_SLDS_DIR = Path(os.getenv("PROD_SLDS_DIR", str(ROOT.parent / "gpu-entrepot/STYLES/SLDS")))  # SLD de production
+# Révision git du dépôt de PROD_SLDS_DIR lue par bin/check_prod.py : l'arbre de travail peut déjà contenir les SLD
+# générés (le contrôle comparerait alors du généré à du généré) ; vide = lire l'arbre de travail
+PROD_SLDS_REF = os.getenv("PROD_SLDS_REF", "origin/main")
 SLDS_DIR = RESULT_DIR / "slds"  # 4. SLD par couche GPU (livrable)
 GPKG = WORK_DIR / "layer/compare.gpkg"  # 5. grille de test
 REPORT_DIR = RESULT_DIR / "report"  # 2. vignettes, 5. planche : versionnée, publiée sur GitHub Pages
@@ -69,7 +72,9 @@ SUP_FILE = GPU_SOURCE / "sup.json"
 # --- Dépôt CNIG DDU-SG5-SYMBOLISATION : sous-module git cnig/ (version : ./bump.sh) ---
 CNIG_DIR = Path(os.getenv("CNIG_DIR", str(ROOT / "cnig")))
 CNIG_GRILLES = CNIG_DIR / "__outils-agp-python-gdb__"
-VALIDATOR_DIR = Path(os.getenv("VALIDATOR_DIR", str(ROOT / "validator-config-gpu"))) / "config"  # IGNF/validator-config-gpu
+VALIDATOR_DIR = (
+    Path(os.getenv("VALIDATOR_DIR", str(ROOT / "validator-config-gpu"))) / "config"
+)  # IGNF/validator-config-gpu
 
 # Interpréteur ayant accès à PyQGIS (le .venv n'en hérite pas) : rendu de référence bin/render_qgis.py
 QGIS_PYTHON = os.getenv("QGIS_PYTHON", "/usr/bin/python3")
