@@ -607,6 +607,7 @@ PROBLEM_TYPES = [
     ("no-plate", "sans vignette du catalogue", "pas de vignette"),
     ("offstd", "absent des standards", "absent des standards"),
     ("obsolete", "type obsolète conservé", "type obsolète"),
+    ("prod-lost", "règle de production perdue", "règle de production «"),
     ("validator", "écart avec le validateur GPU", "validateur"),
 ]
 
@@ -987,47 +988,47 @@ def sheet_row(name, sec, group, images, plates, scores, issues, context, transpa
     return opening + "".join(cells) + "</tr>", found, svgs
 
 
-def coverage_html():
-    """Bloc « couverture des règles de production » d'après result/report/prod_coverage.json (bin/check_prod.py) ;
-    chaîne vide si le contrôle n'a pas été lancé."""
-    path = REPORT_DIR / "prod_coverage.json"
-    if not path.is_file():
-        return ""
-    data = read_json(path)
-    count = {s: sum(r["status"] == s for v in data.values() for r in v) for s in ("couverte", "perdue", "sans objet")}
-    total = sum(count.values())
+def prod_lost_rows(name):
+    """Lignes des règles de production perdues pour la section, d'après result/report/prod_coverage.json
+    (bin/check_prod.py) → [(html, [messages])] ; une ligne par règle et jeu d'entités, fichiers concernés regroupés."""
+    groups = {}
+    for stem, results in read_json(REPORT_DIR / "prod_coverage.json", {}).items():
+        if stem.startswith("sup/"):
+            section = "sup"
+        else:
+            layer, _, suffix = stem.rpartition("_")
+            domain = {"du": "plu", "psmv": "psmv"}.get(suffix)
+            family = layer.partition("_")[0] if layer.startswith(("prescription", "info")) else layer
+            section = f"{domain}_{family}"
+        if section != name:
+            continue
+        for r in results:
+            if r["status"] == "perdue":
+                entities = tuple(
+                    " AND ".join(
+                        f"{k} = " + ("autre valeur" if v == "__autre__" else f"'{v}'") for k, v in x["entity"].items()
+                    )
+                    for x in r["lost"]
+                )
+                groups.setdefault((r["rule"], entities), []).append(stem)
     rows = []
-    for stem, res in data.items():
-        n = {s: sum(r["status"] == s for r in res) for s in count}
-        lost = "".join(
-            f"<div>{html.escape(r['rule'][:80])} : "
-            + html.escape(", ".join(" ".join(f"{k}={v}" for k, v in x["entity"].items()) for x in r["lost"][:6]))
-            + "</div>"
-            for r in res
-            if r["status"] == "perdue"
+    for (rule, entities), stems in sorted(groups.items()):
+        message = (
+            f"⚠ règle de production « {rule} » perdue : entités dessinées en production, plus dessinées par les SLD "
+            f"classiques ({', '.join(stems)})"
         )
+        shown = "".join(f"<div>{html.escape(e, quote=False)}</div>" for e in entities[:6])
+        more = f"<div>… ({len(entities) - 6} autres)</div>" if len(entities) > 6 else ""
         rows.append(
-            f"<tr><td>{html.escape(stem)}</td><td class=n>{len(res)}</td><td class=n>{n['couverte']}</td>"
-            f'<td class="n{" lost" if n["perdue"] else ""}">{n["perdue"]}</td><td class=n>{n["sans objet"]}</td>'
-            f'<td class="lost">{lost}</td></tr>'
+            (
+                f'<tr data-types="{problem_type(message)}" data-extra><td class="sym"><div class="na">—</div></td>'
+                f'<td class="lab">{html.escape(rule)}</td><td class="flt">{shown}{more}</td>'
+                f"{validator_cell(None)}{NO_CELL * 3}"
+                f'<td class="pb"><ul>{_problem_html([{"text": message}])}</ul></td></tr>',
+                [message],
+            )
         )
-    opened = " open" if count["perdue"] else ""
-    summary = (
-        f"Couverture des règles de production par les SLD générés : {count['couverte']} / {total} couvertes, "
-        f"{count['perdue']} perdues, {count['sans objet']} sans objet"
-    )
-    intro = (
-        "Chaque règle des SLD de production (gpu-entrepot) est évaluée sur les entités possibles (types / sous-types, "
-        "zones, secteurs, SUP) à plusieurs échelles ; « perdue » : une entité qu'elle dessinait n'est plus dessinée "
-        "par les SLD classiques générés (<code>bin/check_prod.py</code>)."
-    )
-    head = (
-        "<th>fichier</th><th>règles</th><th>couvertes</th><th>perdues</th><th>sans objet</th><th>perdues : détail</th>"
-    )
-    return (
-        f'<details class="prod"{opened}><summary>{summary}</summary><p>{intro}</p>'
-        f"<table><thead><tr>{head}</tr></thead>{''.join(rows)}</table></details>"
-    )
+    return rows
 
 
 def write_html(sections, images, scores, sha):
@@ -1060,7 +1061,7 @@ def write_html(sections, images, scores, sha):
             n_note += bool(found)
             for key in {problem_type(message) for message in found} | ({"any"} if found else set()):
                 type_counts[key] = type_counts.get(key, 0) + 1
-        for row, found in validator_only_rows(name, cnig_index["entries"], images):
+        for row, found in validator_only_rows(name, cnig_index["entries"], images) + prod_lost_rows(name):
             rows.append(row)
             n_warn += 1
             n_note += 1
@@ -1091,7 +1092,6 @@ def write_html(sections, images, scores, sha):
             svgs=svg_summary(all_svgs),
             scale=int(RES / 0.00028),
             nav=" ".join(nav),
-            coverage=coverage_html(),
             filters=filter_options(type_counts, totals["all"]),
             sections="\n".join(html_sections),
         ),
