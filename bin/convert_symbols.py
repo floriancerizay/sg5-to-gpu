@@ -12,22 +12,19 @@ Codes absents du XML : symbole du code principal du type ; à défaut, aucun sty
 sont pas utilisés ici (seulement pour la planche).
 
 Sorties :
-  data/symbols/script/<domaine>/<code>.sld   une règle par code (Name = code, Title = libellé, filtre
+  work/symbols/script/<domaine>/<code>.sld   une règle par code (Name = code, Title = libellé, filtre
                                               symbole = code), hrefs relatifs « X.svg?… »
-  data/symbols/script/index.json             clé « domaine:code » → {file, source, notes}
-  data/symbols/script/sup_rules.json         règles d'assiette SUP de ref/sup_assiettes.csv (suptype, typeass…)
-  data/symbols/issues.json                   problèmes du symbole d'origine par code : [{text, files}]
-  data/svg/                                  images (pictos du style XML nommés par code ; tuiles pat_, rot_)
-  data/fonts/                                polices des symboles et des étiquettes
+  work/symbols/script/index.json             clé « domaine:code » → {file, source, notes}
+  work/symbols/script/sup_rules.json         règles d'assiette SUP de source/gpu/sup.json (suptype, typeass…)
+  work/symbols/issues.json                   problèmes du symbole d'origine par code : [{text, files}]
+  work/svg/                             images (pictos du style XML nommés par code ; tuiles pat_, rot_)
 """
 
-import csv
 import functools
 import re
 import shutil
 import sys
 import xml.etree.ElementTree as ET
-import zipfile
 from pathlib import Path
 
 from lxml import etree
@@ -38,12 +35,10 @@ from cnig_index import style_xml_symbols
 from config import (
     CNIG_DIR,
     CNIG_INDEX,
-    FONTS_DIR,
     GEOMETRY_NAME,
-    PROD_IMG_DIR,
     ROOT,
     SCRIPT_DIR,
-    SUP_ASSIETTES,
+    SUP_FILE,
     SVG_DIR,
     SYMBOLS_DIR,
     read_json,
@@ -131,7 +126,7 @@ def same_type(code):
 
 
 def write_symbol(entry, syms, source):
-    """SLD d'un code → entrée de data/symbols/script/index.json."""
+    """SLD d'un code → entrée de work/symbols/script/index.json."""
     path = SCRIPT_DIR / entry["domain"] / f"{entry['code'].replace('|', '__')}.sld"
     path.parent.mkdir(parents=True, exist_ok=True)
     rule = sld.rule_xml(entry["code"], entry.get("label"), [("symbole", entry["code"])], syms)
@@ -143,7 +138,7 @@ def convert(index):
     """Conversion des symboles CNIG → ({clé de code: entrée}, règles d'assiette SUP).
 
     Source : bibliothèque de styles QGIS du domaine (PLU_CNIG.xml…), un symbole par code ; les QML ne sont pas lus.
-    Règles d'assiette SUP (jeu « classiques », filtres par attributs) : table ref/sup_assiettes.csv."""
+    Règles d'assiette SUP (jeu « classiques », filtres par attributs) : table source/gpu/sup.json."""
     shutil.rmtree(SCRIPT_DIR, ignore_errors=True)
     svg_names = {}  # sha1 → nom des pictos embarqués déjà écrits (tous domaines)
     entries = {key_of(e): e for e in index["entries"]}
@@ -180,12 +175,15 @@ def convert(index):
 
 
 def assiette_rules(entries, result):
-    """Règles d'assiette SUP filtrées par attributs (jeu « classiques ») : une par ligne de ref/sup_assiettes.csv
+    """Règles d'assiette SUP filtrées par attributs (jeu « classiques ») : une par règle de source/gpu/sup.json
     (suptype, attribut, valeur → code SUP dont le symbole XML est repris), écrites dans
-    data/symbols/script/sup_rules/ → entrées de sup_rules.json. Ligne sans code (T8) : pas de règle, la production
+    work/symbols/script/sup_rules/ → entrées de sup_rules.json. Ligne sans code : pas de règle, la production
     est gardée."""
-    with open(SUP_ASSIETTES, encoding="utf-8") as f:
-        rows = list(csv.DictReader(f, delimiter=";"))
+    rows = [
+        {"suptype": suptype, "attribut": "", "valeur": "", "code": "", **rule}
+        for suptype, sup in read_json(SUP_FILE).items()
+        for rule in sup["regles"]
+    ]
     out = []
     for row in rows:
         key = f"sup:{row['code']}"
@@ -354,7 +352,7 @@ def issue(text, *files):
 
 def produced(entry):
     """Fichier SLD produit par sg5-to-gpu pour un code."""
-    return f"data/symbols/script/{entry['file']}", "SLD produit (sg5-to-gpu)"
+    return f"work/symbols/script/{entry['file']}", "SLD produit (sg5-to-gpu)"
 
 
 def origin_issues(entry, expected, ref_source):
@@ -382,7 +380,7 @@ def style_issues(e, entry, source_file):
     out.extend(
         issue(
             f"⚠ pictogramme {name} manquant",
-            (f"data/svg/{name}", "pictogramme attendu (sg5-to-gpu)"),
+            (f"work/svg/{name}", "pictogramme attendu (sg5-to-gpu)"),
             produced(entry),
             source,
         )
@@ -480,22 +478,8 @@ def build_issues(index, result):
     return issues
 
 
-def symbol_fonts():
-    """Polices des symboles dans data/fonts, avant la conversion : pattern_tiles en tire les tracés des marques de
-    police (trames Wingdings…), build_slds les livre avec les SLD, compare.py les installe sur GeoServer.
-    Sources : STYLES/data/fonts de gpu-entrepot et la police Mostly du dépôt CNIG."""
-    FONTS_DIR.mkdir(parents=True, exist_ok=True)
-    for f in PROD_IMG_DIR.glob("*.[tT][tT][fF]"):
-        shutil.copyfile(f, FONTS_DIR / f.name)
-    with zipfile.ZipFile(CNIG_DIR / "__Ressources/240829 mostly_waves.zip") as z:
-        for name in z.namelist():
-            if name.lower().endswith(".ttf"):
-                (FONTS_DIR / Path(name).name).write_bytes(z.read(name))
-
-
 def main():
     index = read_json(CNIG_INDEX)
-    symbol_fonts()
     shutil.rmtree(SVG_DIR, ignore_errors=True)  # régénéré entièrement à chaque passe
     SVG_DIR.mkdir(parents=True)
 
@@ -503,7 +487,7 @@ def main():
     direct = sum(1 for v in result.values() if not v["source"].startswith("="))
     print(
         f"✅ {len(result)} symboles ({direct} symboles CNIG, {len(result) - direct} codes rattachés à un autre), "
-        f"{len(sup_rules)} règles d'assiette SUP (ref/sup_assiettes.csv) → {SCRIPT_DIR.relative_to(ROOT)}"
+        f"{len(sup_rules)} règles d'assiette SUP (source/gpu/sup.json) → {SCRIPT_DIR.relative_to(ROOT)}"
     )
 
     n = svg_dimensions()

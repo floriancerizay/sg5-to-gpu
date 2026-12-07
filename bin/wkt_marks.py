@@ -192,7 +192,12 @@ def _wkt(rings, cx, cy, h):
     """Anneaux → WKT (y vers le haut, centre du viewBox à l'origine, hauteur du viewBox = 1)."""
 
     def coords(pts):
-        return ", ".join(f"{round((x - cx) / h, DIGITS):g} {round((cy - y) / h, DIGITS):g}" for x, y in pts)
+        out = []
+        for x, y in pts:
+            p = f"{round((x - cx) / h, DIGITS):g} {round((cy - y) / h, DIGITS):g}"
+            if not out or out[-1] != p:  # pas de point doublé (anneau SVG déjà refermé, ou arrondi)
+                out.append(p)
+        return ", ".join(out)
 
     if all(closed for _, closed in rings):
         # GeoServer dimensionne la marque sur l'emprise de la géométrie : celle d'un POLYGON est celle de son

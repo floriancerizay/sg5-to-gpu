@@ -1,4 +1,4 @@
-# Publication de la planche (report/, générée en local par ./run.sh puis commitée) sur GitHub Pages.
+# Publication de la planche (result/report/, générée en local par ./run.sh puis commitée) sur GitHub Pages.
 # Aucun calcul en CI : la chaîne demande GeoServer et QGIS (voir README).
 # Réglage du dépôt : Settings → Pages → Source : « GitHub Actions ».
 name: Planche
@@ -6,7 +6,7 @@ name: Planche
 on:
   push:
     branches: [main]
-    paths: [report/**, .github/workflows/pages.yml]
+    paths: [result/report/**, .github/workflows/pages.yml]
   workflow_dispatch:
 
 permissions:
@@ -27,11 +27,11 @@ jobs:
       - uses: actions/checkout@v4
       - name: Page d'accueil = planche
         run: |
-          test -f report/compare.html
-          cp report/compare.html report/index.html
+          test -f result/report/compare.html
+          cp result/report/compare.html result/report/index.html
       - uses: actions/upload-pages-artifact@v4
         with:
-          path: report
+          path: result/report
 
   deploy:
     needs: build

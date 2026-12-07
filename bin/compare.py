@@ -1,19 +1,18 @@
 #!/usr/bin/env python3
 """
 5. Planche de comparaison des symboles CNIG, colonnes
-  attendu (catalogue PDF CNIG) | QGIS (style CNIG) | Script | problèmes du symbole d'origine | prod actuelle
+  attendu (catalogue PDF CNIG) | QGIS (style CNIG) | Script | problèmes du symbole d'origine
 
-1. Grille de test data/layer/compare.gpkg : une couche par (domaine, couche GPU), géométries des vignettes du
+1. Grille de test work/layer/compare.gpkg : une couche par (domaine, couche GPU), géométries des vignettes du
    catalogue (TEMPLATES, extraites des PDF vectoriels). Prescriptions et informations : une cellule par fiche
    « tt-ss_nnn » où surface, ligne et point reprennent le gabarit de la fiche ; zones : la croix des fiches
    de zonage ; SUP : le polygone des fiches SUP.
    Attributs : symbole + attributs métier (typepsc/stypepsc, typeinf/stypeinf, typezone, suptype, typeass…).
 2. Styles publiés sur le GeoServer local (workspace GEOSERVER_CMP_WORKSPACE) :
-   prod = STYLES/data/du/<couche>.sld (ou SLDS/sup/sup/assiette_sup_s.sld) appliqué aux attributs métier,
    script = SLD par code de l'étape 3 (règles « symbole = code »).
 3. Une image GetMap par (couche, style) + une image QGIS (bin/render_qgis.py), superposées par fiche.
-4. Écart au rendu QGIS par code → data/symbols/scores.json (signalé au-delà de DEVIATION).
-5. report/compare.html ; problèmes : data/symbols/issues.json (étape 3) + écart au rendu QGIS.
+4. Écart au rendu QGIS par code → work/symbols/scores.json (signalé au-delà de DEVIATION).
+5. result/report/compare.html ; problèmes : work/symbols/issues.json (étape 3) + écart au rendu QGIS.
 
 Prérequis : étapes 1 à 3, GeoServer local démarré, PyQGIS (sauf --skip-qgis).
 Usage : bin/compare.py [--sections plu_prescription,...] [--skip-qgis]
@@ -35,6 +34,8 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter
 from scipy import ndimage
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import validator
+
 import geoserver
 import sld
 from config import (
@@ -46,17 +47,17 @@ from config import (
     GEOSERVER_CMP_WORKSPACE,
     GEOSERVER_FONTS,
     GPKG,
-    PROD_IMG_DIR,
+    GPU_SOURCE,
     QGIS_PYTHON,
     REPORT_DIR,
     ROOT,
     SCRIPT_DIR,
-    STYLES_DIR,
     SVG_DIR,
     SYMBOLS_DIR,
     read_json,
     write_json,
 )
+from qgis2sld import ogc_conditions
 
 SCORES = SYMBOLS_DIR / "scores.json"
 ISSUES = SYMBOLS_DIR / "issues.json"
@@ -83,8 +84,7 @@ FIELDS = [
     "txt",
     "libelle",
 ]
-VARIANTS = ("qgis", "script", "prod")  # rendus calculés
-MAIN_VARIANTS = ("qgis", "script")  # colonnes avant les problèmes ; « prod actuelle » tout à droite
+VARIANTS = ("qgis", "script")  # rendus calculés : une colonne chacun
 # écart au rendu QGIS au-delà duquel le symbole est signalé (le déphasage des trames est neutralisé par distance)
 DEVIATION = 6.0
 MAX_SHIFT = 16  # px : décalage de phase des trames toléré par la métrique
@@ -294,34 +294,18 @@ def write_gpkg(layers):
 # --- 2. Styles ----------------------------------------------------------------------------------
 
 
-def geoserver_href(href, sub="", src=None):
+def geoserver_href(href):
     """href local GeoServer + empreinte du contenu (v=…) : GeoServer garde les images en cache par URL,
     un pictogramme modifié sous le même nom resterait affiché dans son ancienne version."""
-    url = sld.normalize_href(href, f"file://{GEOSERVER_CMP_IMG}/{sub}")
-    path = (src or SVG_DIR) / url.split("?")[0].rsplit("/", 1)[-1]
+    url = sld.normalize_href(href, f"file://{GEOSERVER_CMP_IMG}/")
+    path = SVG_DIR / url.split("?")[0].rsplit("/", 1)[-1]
     if path.is_file():
         url += ("&" if "?" in url else "?") + "v=" + sld.image_version(path)
     return url
 
 
-def prod_style(name):
-    """SLD de production d'une couche de la planche, pictogrammes servis depuis GEOSERVER_CMP_IMG/prod ; ou None."""
-    domain, _, layer = name.partition("_")
-    # SUP : style des assiettes surfaciques, appliqué à l'attribut suptype de la grille de test
-    path = STYLES_DIR / ("SLDS/sup/sup/assiette_sup_s.sld" if domain == "sup" else f"data/du/{layer}.sld")
-    if not path.is_file():
-        return None
-    text = path.read_text(encoding="utf-8")
-    # pictogrammes de production dans un sous-dossier : 24 portent le nom d'un SVG CNIG au dessin différent
-    return re.sub(
-        r'xlink:href="([^"]+)"',
-        lambda m: f'xlink:href="{html.escape(geoserver_href(html.unescape(m.group(1)), "prod/", PROD_IMG_DIR))}"',
-        text,
-    )
-
-
 def script_style(name, rows):
-    """SLD « symbole = code » d'une couche, depuis data/symbols/script."""
+    """SLD « symbole = code » d'une couche, depuis work/symbols/script."""
     domain = name.split("_")[0]
     index = read_json(SCRIPT_DIR / "index.json")
     rules = [
@@ -350,10 +334,7 @@ def install_resources():
     img.mkdir(parents=True, exist_ok=True)
     for f in SVG_DIR.glob("*"):
         shutil.copyfile(f, img / f.name)
-    (img / "prod").mkdir(exist_ok=True)
-    for f in list(PROD_IMG_DIR.glob("*.svg")) + list(PROD_IMG_DIR.glob("*.png")):
-        shutil.copyfile(f, img / "prod" / f.name)
-    # data/fonts : rempli par bin/convert_symbols.py (polices des symboles et des étiquettes)
+    # source/fonts : polices des symboles et des étiquettes
     fonts = Path(GEOSERVER_FONTS)
     fonts.mkdir(parents=True, exist_ok=True)
     new = [f.name for f in FONTS_DIR.glob("*") if not (fonts / f.name).exists()]
@@ -555,6 +536,9 @@ PROBLEM_TYPES = [
     ("render", "problème de rendu", ("non traduit", "presque jointif", "pictogramme", "écart au rendu QGIS")),
     ("font-mark", "marque de police", "marque de police"),
     ("no-plate", "sans vignette du catalogue", "pas de vignette"),
+    ("offstd", "absent des standards", "absent des standards"),
+    ("obsolete", "type obsolète conservé", "type obsolète"),
+    ("validator", "écart avec le validateur GPU", "validateur"),
 ]
 
 
@@ -588,7 +572,7 @@ def problems(key, scores, issues, script):
         entry = script.get(key, {})
         files = [[entry["source"], "symbole QGIS (rendu de référence)"]] if entry.get("source") else []
         if entry.get("file"):
-            files.append([f"data/symbols/script/{entry['file']}", "SLD produit (sg5-to-gpu)"])
+            files.append([f"work/symbols/script/{entry['file']}", "SLD produit (sg5-to-gpu)"])
         out.append({"text": f"⚠ écart au rendu QGIS : {d:.1f}", "files": files})
     return out
 
@@ -712,28 +696,180 @@ def transparent_by_group(index, sections):
     return out
 
 
+SCALE_FILTER = {"ge": "highscale (< 1:15 000)", "pe": "lowscale (1:15 000 – 1:150 000)"}
+
+
+@functools.cache
+def sup_filters():
+    """code SUP → filtre de la règle d'assiette des SLD classiques (work/symbols/script/sup_rules.json)."""
+    return {
+        r["code"]: " AND ".join(f"{k} = '{v}'" for k, v in ogc_conditions(r["suptype"], r["attrs"]))
+        for r in read_json(SCRIPT_DIR / "sup_rules.json", [])
+    }
+
+
+def sld_filter(entry):
+    """Filtre ogc:Filter des SLD classiques qui sélectionne le symbole de ce code (texte « attribut = 'valeur' »), ou
+    None s'il n'a pas de règle propre (sous-code SUP, variante écartée)."""
+    if entry["domain"] == "sup":
+        return sup_filters().get(entry["code"])
+    text = " AND ".join(f"{k} = '{v}'" for k, v in entry["attrs"].items())
+    scale = SCALE_FILTER.get(entry.get("scale") or "")
+    return f"{text} · {scale}" if scale else text
+
+
+def validator_cell(configs, off=False):
+    """Cellule « validateur » : configurations de validator-config-gpu où le code est admis."""
+    if configs is None:
+        return '<td class="val"><div class="na">—</div></td>'
+    if not configs and off:
+        return (
+            '<td class="val"><div class="na" title="absent de tous les standards (PLU / PSMV) : '
+            'le validateur est conforme">absent des standards</div></td>'
+        )
+    if not configs:
+        return '<td class="val"><div class="no" title="absent de validator-config-gpu">⚠ absent</div></td>'
+    return '<td class="val">' + "".join(f"<div>{html.escape(c)}</div>" for c in configs) + "</td>"
+
+
+def merge_configs(lists):
+    """Réunit les configurations de plusieurs codes (géométries) ; None si aucune couche contrôlée. Un nom sans
+    « (type) » l'emporte sur le même nom « (type) »."""
+    lists = [x for x in lists if x is not None]
+    if not lists:
+        return None
+    names = {}
+    for item in (c for lst in lists for c in lst):
+        base = item.removesuffix(" (type)")
+        names[base] = names.get(base, True) and item.endswith(" (type)")
+    return [n + (" (type)" if only else "") for n, only in sorted(names.items())]
+
+
+NO_CELL = '<td class="render"><div class="na">—</div></td>'
+
+
+def validator_geometry_gap(name, entry, present):
+    """Remarque d'une fiche prescription / information : géométries où le validateur admet le type et le sous-type
+    (liste complète d'une configuration) alors que la fiche n'a pas de symbole CNIG → item ou None."""
+    kind = name.partition("_")[2]
+    type_, sub = (entry.get("typepsc") or entry.get("typeinf")), (entry.get("stypepsc") or entry.get("stypeinf"))
+    missing = []
+    for geom, letter in (("surf", "S"), ("lin", "L"), ("pct", "P")):
+        full = [
+            c
+            for c in validator.du_versions(entry["domain"], kind, geom, type_, sub, per_geom=True)
+            if not c.endswith("(type)")
+        ]
+        if full and letter not in present:
+            missing.append(f"{GEOM_LETTER[letter]} ({validator.short(validator.latest(dict.fromkeys(full)))})")
+    if not missing:
+        return None
+    return {"text": f"⚠ validateur : {', '.join(missing)} sans symbole dans le dépôt CNIG"}
+
+
+@functools.cache
+def prod_titles(family):
+    """→ {type: intitulé} des règles de production (source/gpu/sld) d'une famille prescription / info."""
+    out = {}
+    for path in sorted((GPU_SOURCE / "sld").glob(f"{family}_*.sld")):
+        for r in sld.rules(sld.parse(path)):
+            node = sld.child(r, "Title")
+            name = (sld.child(r, "Name").text or "").strip()
+            title = " ".join(((node.text if node is not None else "") or "").split())
+            if name and title:
+                out.setdefault(name, title)
+    return out
+
+
+def validator_only_rows(name, cnig_entries):
+    """Lignes des valeurs du validateur sans symbole dans le dépôt CNIG pour la section → [(html, [messages])]."""
+    domain, _, family = name.partition("_")
+    rows = []
+
+    def add(flt, label, configs, message="⚠ dans le validateur GPU, absent du dépôt CNIG"):
+        cfg = "".join(f"<div>{html.escape(c)}</div>" for c in sorted(configs))
+        rows.append(
+            (
+                f'<tr data-types="{problem_type(message)}" data-extra><td class="sym"><div class="na">—</div></td>'
+                f'<td class="lab">{html.escape(label)}</td><td class="flt">{html.escape(flt, quote=False)}</td>'
+                f'<td class="val">{cfg}</td>{NO_CELL * 3}'
+                f'<td class="pb"><ul>{_problem_html([{"text": message}])}</ul></td></tr>',
+                [message],
+            )
+        )
+
+    layers = [e for e in cnig_entries if e["domain"] == domain]
+    if name in ("plu_prescription", "plu_info", "psmv_prescription", "psmv_info"):
+        kind = "prescription" if family == "prescription" else "info"
+        tattr, sattr = ("typepsc", "stypepsc") if kind == "prescription" else ("typeinf", "stypeinf")
+        have = {(e["attrs"][tattr], e["attrs"][sattr]) for e in layers if e["layer"].startswith(kind)}
+        for (type_, sub), item in sorted(validator.du_catalog(domain, kind).items()):
+            if (type_, sub) not in have and type_ != "00":
+                add(f"{tattr} = '{type_}' AND {sattr} = '{sub}'", item["label"], item["configs"])
+        titles = prod_titles(family)
+        seen = {e["attrs"][tattr] for e in layers if e["layer"].startswith(kind)}
+        for type_, configs in sorted(validator.obsolete_types(domain, kind).items()):
+            if type_ not in seen and type_ != "00":
+                add(
+                    f"{tattr} = '{type_}'",
+                    titles.get(type_, ""),
+                    configs,
+                    "ℹ type obsolète (anciennes versions du standard), sans symbole CNIG : conservé via la règle "
+                    "de production des SLD (données potentiellement concernées)",
+                )
+    elif family == "zone_urba":
+        have = {e["attrs"]["typezone"] for e in layers if e["layer"] == "zone_urba"}
+        for value, configs in sorted(validator.values_catalog(validator.zone_types(domain)).items()):
+            if value not in have:
+                add(f"typezone = '{value}'", "", configs)
+    elif family == "secteur_cc":
+        have = {e["attrs"]["typesect"] for e in layers if e["layer"] == "secteur_cc"}
+        for value, configs in sorted(validator.values_catalog(validator.sector_types()).items()):
+            if value not in have:
+                add(f"typesect = '{value}'", "", configs)
+    elif name == "sup":
+        have = {e["attrs"]["suptype"] for e in layers}
+        for code, configs in sorted(validator.sup_catalog().items()):
+            if code not in have and configs:
+                add(f"suptype = '{code}'", "", configs)
+    return rows
+
+
 def sheet_row(name, sec, group, images, plates, scores, issues, context, transparent=()):
     """Ligne HTML d'une fiche → (html, remarques « ⚠ » / « ℹ » de la fiche, SVG chargés par ses styles).
     transparent : variantes « transparent » (_000) du même type et sous-type, listées sous les codes."""
     entries = [(layer, group["codes"][layer]) for layer in sec["layers"] if layer in group["codes"]]
     first = entries[0][1]
 
-    def geometry(layer):
-        """Étiquette « surf. », « lin. », « pct. » des fiches à plusieurs géométries."""
-        return f'<span class="geom">{GEOM_LETTER[geom_of(layer)]}</span>' if sec["sheet"] else ""
-
     keys = [f"{row['domain']}:{row['code']}" for _, row in entries]
+    index_entries = context[0]
+    filters = []
+    for key in keys:
+        flt = sld_filter(index_entries[key])
+        if flt not in filters:
+            filters.append(flt)
+    filter_html = "".join(
+        f'<div title="filtre des SLD classiques">{html.escape(f, quote=False)}</div>'
+        if f
+        else '<div class="none" title="aucune règle propre dans les SLD classiques">pas de filtre propre</div>'
+        for f in filters
+    )
+    configs = merge_configs(
+        [validator.entry_configs(index_entries[key]) for key in keys]
+        + [validator.entry_configs(t) for t in transparent]
+    )
+    off = configs == [] and all(validator.off_standard(index_entries[key]) for key in keys)
     codes = "".join(
-        f"<div>{geometry(layer)}<code>{html.escape(row['code'])}</code>{source_tag(context[1].get(key))}</div>"
+        f"<div><code>{html.escape(row['code'])}</code>{source_tag(context[1].get(key))}</div>"
         for (layer, row), key in zip(entries, keys, strict=True)
     ) + "".join(
-        f"<div>{geometry(t['layer'])}<code>{html.escape(t['code'])}</code>"
+        f"<div><code>{html.escape(t['code'])}</code>"
         f'<span class="src tr" title="{html.escape(TRANSPARENT_TITLE)}">transp.</span></div>'
         for t in transparent
     )
     vignette = next((plates[key] for key in keys if key in plates), None)
 
-    index_entries, script = context
+    script = context[1]
     svgs = fiche_svgs(keys, script)
     detail, found, found_items = [], [], []
     for layer, key in [(layer, k) for (layer, _), k in zip(entries, keys, strict=True)] + [
@@ -748,25 +884,80 @@ def sheet_row(name, sec, group, images, plates, scores, issues, context, transpa
         detail.append(_problem_html([missing]))
         found.append(missing["text"])
 
+    if sec["sheet"] and group["key"].endswith("_001"):
+        gap = validator_geometry_gap(name, first, {geom_of(layer) for layer, _ in entries})
+        if gap:
+            detail.append(_problem_html([gap]))
+            found.append(gap["text"])
+    if configs is not None and not configs:
+        absent = {
+            "text": "ℹ absent des standards : symbole propre au dépôt CNIG (validator-config-gpu conforme)"
+            if off
+            else "ℹ absent du validateur GPU (validator-config-gpu)"
+        }
+        detail.append(_problem_html([absent]))
+        found.append(absent["text"])
     notes = f"<ul>{''.join(detail)}</ul>" if detail else '<span class="ok">aucune</span>'
     cells = [
-        f'<td class="codes">{codes}<span class="cls">{html.escape(first["classement"])}</span></td>',
-        f'<td class="lab">{html.escape(first["label"])}</td>',
+        f'<td class="sym codes">{codes}</td>',
+        f'<td class="lab">{html.escape(first["label"])}<br>'
+        f'<span class="cls">{html.escape(first["classement"])}</span></td>',
+        f'<td class="flt">{filter_html}</td>',
+        validator_cell(configs, off),
         plate(vignette),
-        *(
-            tile(images.get((name, v)), group["cell"], badge=svg_badge(svgs) if v == "script" else "")
-            for v in MAIN_VARIANTS
-        ),
+        *(tile(images.get((name, v)), group["cell"], badge=svg_badge(svgs) if v == "script" else "") for v in VARIANTS),
         f'<td class="pb">{notes}</td>',
-        tile(images.get((name, "prod")), group["cell"], "render prod"),
     ]
     types = sorted({problem_type(message) for message in found})
     opening = f'<tr data-types="{" ".join(types)}">' if types else "<tr>"
     return opening + "".join(cells) + "</tr>", found, svgs
 
 
+def coverage_html():
+    """Bloc « couverture des règles de production » d'après result/report/prod_coverage.json (bin/check_prod.py) ;
+    chaîne vide si le contrôle n'a pas été lancé."""
+    path = REPORT_DIR / "prod_coverage.json"
+    if not path.is_file():
+        return ""
+    data = read_json(path)
+    count = {s: sum(r["status"] == s for v in data.values() for r in v) for s in ("couverte", "perdue", "sans objet")}
+    total = sum(count.values())
+    rows = []
+    for stem, res in data.items():
+        n = {s: sum(r["status"] == s for r in res) for s in count}
+        lost = "".join(
+            f"<div>{html.escape(r['rule'][:80])} : "
+            + html.escape(", ".join(" ".join(f"{k}={v}" for k, v in x["entity"].items()) for x in r["lost"][:6]))
+            + "</div>"
+            for r in res
+            if r["status"] == "perdue"
+        )
+        rows.append(
+            f"<tr><td>{html.escape(stem)}</td><td class=n>{len(res)}</td><td class=n>{n['couverte']}</td>"
+            f'<td class="n{" lost" if n["perdue"] else ""}">{n["perdue"]}</td><td class=n>{n["sans objet"]}</td>'
+            f'<td class="lost">{lost}</td></tr>'
+        )
+    opened = " open" if count["perdue"] else ""
+    summary = (
+        f"Couverture des règles de production par les SLD générés : {count['couverte']} / {total} couvertes, "
+        f"{count['perdue']} perdues, {count['sans objet']} sans objet"
+    )
+    intro = (
+        "Chaque règle des SLD de production (gpu-entrepot) est évaluée sur les entités possibles (types / sous-types, "
+        "zones, secteurs, SUP) à plusieurs échelles ; « perdue » : une entité qu'elle dessinait n'est plus dessinée "
+        "par les SLD classiques générés (<code>bin/check_prod.py</code>)."
+    )
+    head = (
+        "<th>fichier</th><th>règles</th><th>couvertes</th><th>perdues</th><th>sans objet</th><th>perdues : détail</th>"
+    )
+    return (
+        f'<details class="prod"{opened}><summary>{summary}</summary><p>{intro}</p>'
+        f"<table><thead><tr>{head}</tr></thead>{''.join(rows)}</table></details>"
+    )
+
+
 def write_html(sections, images, scores, sha):
-    """Planche report/compare.html : un seul tableau, une section par couche, une ligne par fiche.
+    """Planche result/report/compare.html : un seul tableau, une section par couche, une ligne par fiche.
     → nombre de fiches {"all", "warn" (avec « ⚠ »), "note" (avec « ⚠ » ou « ℹ »)}.
 
     Le filtre de la page propose chaque type de problème présent, avec son nombre de fiches."""
@@ -778,7 +969,7 @@ def write_html(sections, images, scores, sha):
         read_json(SCRIPT_DIR / "index.json", {}),
     )
     transparent = transparent_by_group(cnig_index, sections)
-    ncols = 4 + len(VARIANTS)
+    ncols = 6 + len(VARIANTS)
     html_sections, nav = [], []
     totals = {"all": 0, "warn": 0, "note": 0}
     all_svgs = set()  # SVG chargés par les styles script de la planche
@@ -795,7 +986,13 @@ def write_html(sections, images, scores, sha):
             n_note += bool(found)
             for key in {problem_type(message) for message in found} | ({"any"} if found else set()):
                 type_counts[key] = type_counts.get(key, 0) + 1
-        n = len(sec["groups"])
+        for row, found in validator_only_rows(name, cnig_index["entries"]):
+            rows.append(row)
+            n_warn += 1
+            n_note += 1
+            for key in {problem_type(message) for message in found} | {"any"}:
+                type_counts[key] = type_counts.get(key, 0) + 1
+        n = len(sec["groups"]) + sum("data-extra" in r[:80] for r in rows)
         totals["all"] += n
         totals["warn"] += n_warn
         totals["note"] += n_note
@@ -820,6 +1017,7 @@ def write_html(sections, images, scores, sha):
             svgs=svg_summary(all_svgs),
             scale=int(RES / 0.00028),
             nav=" ".join(nav),
+            coverage=coverage_html(),
             filters=filter_options(type_counts, totals["all"]),
             sections="\n".join(html_sections),
         ),
@@ -845,9 +1043,9 @@ def main():
 
     styles = {}
     for name, rows in layers.items():
-        for variant, text in (("prod", prod_style(name)), ("script", script_style(name, rows))):
-            if text:
-                styles[f"{variant}_{name}"] = text
+        text = script_style(name, rows)
+        if text:
+            styles[f"script_{name}"] = text
     install_resources()
     publish(styles)
     print(f"✅ GeoServer {GEOSERVER_CMP_WORKSPACE} : {len(styles)} styles")
@@ -858,10 +1056,9 @@ def main():
     jobs = []
     for name in layers:
         box, size = bbox(size_of[name])
-        for variant in ("prod", "script"):
-            style = f"{variant}_{name}"
-            if style in styles:
-                getmap(name, style, box, size, img_dir / f"{style}.png")
+        style = f"script_{name}"
+        if style in styles:
+            getmap(name, style, box, size, img_dir / f"{style}.png")
         domain = name.partition("_")[0]
         xml = CNIG_DIR / f"{domain.upper()}/QGIS/{domain.upper()}_CNIG.xml"
         if xml.is_file() and not args.skip_qgis:

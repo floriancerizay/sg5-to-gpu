@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Styles GeoServer des symboles CNIG : conversion des symboles QGIS du CNIG (bin/qgis2sld.py), rendu GeoServer / QGIS,
-# SLD par couche GPU (data/slds), planche report/compare.html et problèmes du symbole d'origine
-# (data/symbols/issues.json). Détail des étapes : README.md.
+# SLD par couche GPU (result/slds), planche result/report/compare.html et problèmes du symbole d'origine
+# (work/symbols/issues.json). Détail des étapes : README.md.
 
 set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
@@ -73,9 +73,7 @@ fail() { echo "❌ $*" >&2; exit 1; }
   || fail "dépendances manquantes dans $PYTHON : (cd $SCRIPT_DIR && $PYTHON -m pip install -r requirements.txt)"
 [ -n "$(ls -A "$CNIG_DIR" 2>/dev/null)" ] \
   || fail "dépôt CNIG absent de $CNIG_DIR : git submodule update --init"
-[ -n "${GPU_DIR:-}" ] || fail "GPU_DIR non défini : chemin d'un clone de gpu-entrepot, à indiquer dans .env (voir .env.example)"
-[ -d "$GPU_DIR/STYLES/data/du" ] && [ -d "$GPU_DIR/COUCHES" ] \
-  || fail "GPU_DIR=$GPU_DIR : STYLES/data/du ou COUCHES absent, ce n'est pas un clone de gpu-entrepot"
+[ -d source/gpu ] || fail "source/gpu absent : sources propres au GPU (voir config.py)"
 command -v ogr2ogr >/dev/null || fail "ogr2ogr absent (gdal-bin)"
 command -v pdftoppm >/dev/null || fail "pdftoppm absent (poppler-utils)"
 if run_step compare || [ ${#SLDS_ARGS[@]} -gt 0 ]; then
@@ -85,7 +83,6 @@ if run_step compare || [ ${#SLDS_ARGS[@]} -gt 0 ]; then
   fi
 fi
 echo "CNIG : $CNIG_DIR ($(git -C "$CNIG_DIR" log -1 --format='%h %cs' 2>/dev/null || echo 'hors git'))"
-echo "GPU  : $GPU_DIR ($(git -C "$GPU_DIR" log -1 --format='%h %cs' 2>/dev/null || echo 'hors git'))"
 
 # --- 1. Index des codes CNIG -------------------------------------------------------------------
 if run_step index; then
@@ -107,8 +104,10 @@ fi
 
 # --- 4. SLD par couche GPU (classiques / par symbole) -------------------------------------------
 if run_step slds; then
-  echo "== 4/5 assemblage des SLD par couche (data/slds)"
+  echo "== 4/5 assemblage des SLD par couche (result/slds)"
   "$PYTHON" bin/build_slds.py ${SLDS_ARGS[@]+"${SLDS_ARGS[@]}"}
+  "$PYTHON" bin/build_symbole_sql.py
+  [ -d "${PROD_SLDS_DIR:-../gpu-entrepot/STYLES/SLDS}" ] && "$PYTHON" bin/check_prod.py
 fi
 
 # --- 5. Rendus, écarts, planche --------------------------------------------------------

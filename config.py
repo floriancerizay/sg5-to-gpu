@@ -26,15 +26,19 @@ def _load_env(path):
 _load_env(ROOT / ".env")
 
 # --- Sorties ---
-DATA_DIR = ROOT / "data"  # sorties intermédiaires, non versionnées
-CNIG_INDEX = DATA_DIR / "cnig_index.json"  # 1. index des codes CNIG
-SVG_DIR = DATA_DIR / "svg"  # 3. pictogrammes et tuiles
-FONTS_DIR = DATA_DIR / "fonts"  # 3. polices des symboles et des étiquettes
-SYMBOLS_DIR = DATA_DIR / "symbols"  # 3. diagnostics, 5. écarts au rendu QGIS
+SOURCE_DIR = ROOT / "source"  # entrées versionnées propres au projet (le dépôt CNIG est le sous-module cnig/)
+RESULT_DIR = ROOT / "result"  # livrables : SLD, légendes, planche (ignoré par git, sauf report/ et index CNIG archivés)
+WORK_DIR = ROOT / "work"  # fichiers de travail, hors livrable, non versionnés
+CNIG_INDEX = WORK_DIR / "cnig_index.json"  # 1. index des codes CNIG
+CNIG_ARCHIVES = RESULT_DIR  # index CNIG archivés par version (cnig_index.<sha>.json), versionnés
+SVG_DIR = WORK_DIR / "svg"  # 3. pictogrammes et tuiles (à déployer avec les SLD : élagués par build_slds.py)
+FONTS_DIR = SOURCE_DIR / "fonts"  # polices des symboles et des étiquettes (entrée, à installer avec les SLD)
+SYMBOLS_DIR = WORK_DIR / "symbols"  # 3. diagnostics, 5. écarts au rendu QGIS
 SCRIPT_DIR = SYMBOLS_DIR / "script"  # 3. un SLD par code
-SLDS_DIR = DATA_DIR / "slds"  # 4. SLD par couche GPU (livrable)
-GPKG = DATA_DIR / "layer/compare.gpkg"  # 5. grille de test
-REPORT_DIR = ROOT / "report"  # 2. vignettes, 5. planche : versionnée, publiée sur GitHub Pages
+PROD_SLDS_DIR = Path(os.getenv("PROD_SLDS_DIR", str(ROOT.parent / "gpu-entrepot/STYLES/SLDS")))  # SLD de production
+SLDS_DIR = RESULT_DIR / "slds"  # 4. SLD par couche GPU (livrable)
+GPKG = WORK_DIR / "layer/compare.gpkg"  # 5. grille de test
+REPORT_DIR = RESULT_DIR / "report"  # 2. vignettes, 5. planche : versionnée, publiée sur GitHub Pages
 
 # --- GeoServer local de la planche ---
 GEOSERVER_URL = os.getenv("GEOSERVER_URL", "http://localhost:8080/geoserver")
@@ -52,24 +56,20 @@ GEOMETRY_NAME = os.getenv("GEOMETRY_NAME", "the_geom")
 # car 24 pictos de production portent le nom d'un SVG CNIG au dessin différent
 SLD_IMG_URL = os.getenv("SLD_IMG_URL", "https://data.geopf.fr/annexes/gpu/geoserver/images/cnig/")
 
-# Table des règles d'assiette SUP (jeu « classiques ») : suptype, attribut, valeur → code SUP dont le symbole est repris
-SUP_ASSIETTES = ROOT / "ref/sup_assiettes.csv"
-
-# --- Production GPU : clone de gpu-entrepot (GPU_DIR, obligatoire ; relatif à la racine du dépôt) ---
-#   STYLES/data/du, STYLES/data/sup     SLD de production : référence de la planche, règles conservées
-#   STYLES/data/fonts                   pictogrammes et polices de production
-#   STYLES/SLDS/notsup                  couches hors CNIG reprises telles quelles
-#   STYLES/SLDS/sup/sup/assiette_sup_s.sld, COUCHES/CouchesWMS.csv, COUCHES/supByCategory.json : couches SUP
-if not os.getenv("GPU_DIR"):
-    raise SystemExit("GPU_DIR non défini : chemin d'un clone de gpu-entrepot, à indiquer dans .env (voir .env.example)")
-GPU_DIR = (ROOT / os.path.expanduser(os.environ["GPU_DIR"])).resolve()
-STYLES_DIR = GPU_DIR / "STYLES"
-COUCHES_DIR = GPU_DIR / "COUCHES"
-PROD_IMG_DIR = STYLES_DIR / "data/fonts"  # pictogrammes (mêmes noms que des SVG CNIG) et polices de production
+# --- Sources propres au GPU (versionnées, copiées de la production, à maintenir ici) ---
+#   source/gpu/sld/<couche>.sld   SLD de production des couches DU : règles conservées pour les types absents du CNIG,
+#                             et couches hors CNIG reprises telles quelles (document, municipality, scot, mec)
+#   source/gpu/CouchesWMS.json    arborescence des couches SUP : catégories → suptypes
+#   source/gpu/sup.json           par suptype : tables, échelles, règles d'assiette (attribut, valeur → code CNIG)
+#   source/gpu/sld/sup/<suptype>/<table>.xml   règles SUP hors CNIG (4 fichiers)
+#   source/fonts/             polices des symboles et des étiquettes (aussi à installer côté GeoServer)
+GPU_SOURCE = SOURCE_DIR / "gpu"
+SUP_FILE = GPU_SOURCE / "sup.json"
 
 # --- Dépôt CNIG DDU-SG5-SYMBOLISATION : sous-module git cnig/ (version : ./bump.sh) ---
 CNIG_DIR = Path(os.getenv("CNIG_DIR", str(ROOT / "cnig")))
 CNIG_GRILLES = CNIG_DIR / "__outils-agp-python-gdb__"
+VALIDATOR_DIR = Path(os.getenv("VALIDATOR_DIR", str(ROOT / "validator-config-gpu"))) / "config"  # IGNF/validator-config-gpu
 
 # Interpréteur ayant accès à PyQGIS (le .venv n'en hérite pas) : rendu de référence bin/render_qgis.py
 QGIS_PYTHON = os.getenv("QGIS_PYTHON", "/usr/bin/python3")

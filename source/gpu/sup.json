@@ -1,0 +1,478 @@
+{
+  "a1": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 1100000},
+    "regles": [
+      {"code": "A1|gen|ass"}
+    ]
+  },
+  "a2": {
+    "tables": ["assiette_sup_l", "assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "A2|gen|ass"}
+    ]
+  },
+  "a3": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "A3|gen|ass"}
+    ]
+  },
+  "a4": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "A4|gen|ass"}
+    ]
+  },
+  "a5": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "A5|gen_eaupotable|ass"}
+    ]
+  },
+  "a6": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "A6|gen|ass"}
+    ]
+  },
+  "a7": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 1100000},
+    "regles": [
+      {"code": "A7|gen|ass"}
+    ]
+  },
+  "a8": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 1100000},
+    "regles": [
+      {"code": "A8|gen_montagne|ass"}
+    ]
+  },
+  "a9": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "A9|gen|ass"}
+    ]
+  },
+  "a10": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "A10|gen|ass"}
+    ]
+  },
+  "ac1": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"attribut": "typeass", "valeur": "Périmètre des abords", "code": "AC1|gen_classe|ass_abor"},
+      {"attribut": "typeass", "valeur": "Monument historique", "code": "AC1|gen_classe|ass_mh"}
+    ]
+  },
+  "ac2": {
+    "tables": ["assiette_sup_p", "assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"attribut": "type", "valeur": "Inscrit", "code": "AC2|gen_inscrit|ass"},
+      {"attribut": "type", "valeur": "Classé", "code": "AC2|gen_classe|ass"}
+    ]
+  },
+  "ac3": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 1100000},
+    "regles": [
+      {"code": "AC3|gen_reservenatnationale|ass"}
+    ]
+  },
+  "ac4": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "AC4|gen|ass"}
+    ]
+  },
+  "ac4bis": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "AC4bis|gen|ass"}
+    ]
+  },
+  "ar1": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 25000},
+    "regles": [
+      {"code": "AR1|gen|ass_sol"}
+    ]
+  },
+  "ar2": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 25000},
+    "regles": [
+      {"code": "AR2|gen|ass_sol"}
+    ]
+  },
+  "ar3": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 50000},
+    "regles": [
+      {"attribut": "typeass", "valeur": "Zone de prohibition 2", "code": "AR3|gen|ass_prohibition2"},
+      {"attribut": "typeass", "valeur": "Zone de prohibition 1", "code": "AR3|gen|ass_prohibition1", "remarque": "ajouté d'après le SLD de production (STYLES/SLDS/sup/sup/assiette_sup_s.sld)"},
+      {"attribut": "typeass", "valeur": "Zone d'isolement", "code": "AR3|gen|ass_isolement", "remarque": "valeur tronquée à l'apostrophe dans la lecture du QML, rétablie"}
+    ]
+  },
+  "ar4": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "AR4|gen|ass"}
+    ]
+  },
+  "ar5": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 25000},
+    "regles": [
+      {"code": "AR5|gen|ass"}
+    ]
+  },
+  "ar6": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "AR6|gen|ass"}
+    ]
+  },
+  "as1": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"attribut": "typeass", "valeur": "Périmètre de protection immédiate", "code": "AS1|gen_eaupotable|ass_immediat"},
+      {"attribut": "typeass", "valeur": "Périmètre de protection rapprochée", "code": "AS1|gen_eaupotable|ass_rapproche"},
+      {"attribut": "typeass", "valeur": "Périmètre de protection éloignée", "code": "AS1|gen_eaupotable|ass_eloigne"},
+      {"attribut": "typeass", "valeur": "Périmètre de protection eau minérale", "code": "AS1|gen_eauminerale|ass"}
+    ]
+  },
+  "as2": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "AS2|gen|ass"}
+    ]
+  },
+  "el2bis": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "EL2bis|gen|ass"}
+    ]
+  },
+  "el3": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"attribut": "typeass", "valeur": "Halage", "code": "EL3|gen|ass_halage"},
+      {"attribut": "typeass", "valeur": "Marchepied", "code": "EL3|gen|ass_marchepied"}
+    ]
+  },
+  "el4": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "EL4|gen|ass_sol"}
+    ]
+  },
+  "el5": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "EL5|gen|ass"}
+    ]
+  },
+  "el6": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "EL6|gen|ass"}
+    ]
+  },
+  "el7": {
+    "tables": ["assiette_sup_l", "assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "EL7|gen|ass"}
+    ]
+  },
+  "el8": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "EL8|gen|ass_sol"}
+    ]
+  },
+  "el9": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "EL9|gen_limdompubmaritim|ass"}
+    ]
+  },
+  "el10": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 1100000},
+    "regles": [
+      {"code": "EL10|gen|ass"}
+    ]
+  },
+  "el11": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "EL11|gen|ass"}
+    ]
+  },
+  "i1": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"min": 25000, "max": 150000},
+    "regles": [
+      {"code": "I1|gen_canalgaz|ass"}
+    ]
+  },
+  "i2": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "I2|gen_pyloneturbine|ass"}
+    ]
+  },
+  "i3": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"min": 25000, "max": 150000},
+    "regles": [
+      {"attribut": "typeass", "valeur": "Zone de protection", "code": "I3|gen_installannexegaz|ass_protection"},
+      {"attribut": "typeass", "valeur": "Zone de passage", "code": "I3|gen_canalgaz|ass_passage"}
+    ]
+  },
+  "i4": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"attribut": "type", "valeur": "Aérien", "code": "I4|gen_cableaerien_inf45|ass"},
+      {"attribut": "type", "valeur": "Souterrain", "code": "I4|gen_cablesouterrain|ass"}
+    ]
+  },
+  "i5": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "I5|gen_canalisation|ass"}
+    ]
+  },
+  "i6": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "I6|gen|ass"}
+    ]
+  },
+  "i7": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "I7|gen|ass"}
+    ]
+  },
+  "i9": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "I9|gen|ass"}
+    ]
+  },
+  "i10": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "I10|gen|ass"}
+    ]
+  },
+  "int1": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "INT1|gen|ass"}
+    ]
+  },
+  "js1": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "JS1|gen|ass"}
+    ]
+  },
+  "pm1": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "PM1|gen_pprnp|ass"}
+    ]
+  },
+  "pm1bis": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "PM1bis|gen|ass"}
+    ]
+  },
+  "pm2": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "PM2|gen_icpe|ass"}
+    ]
+  },
+  "pm3": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "PM3|gen|ass"}
+    ]
+  },
+  "pm4": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "PM4|gen|ass"}
+    ]
+  },
+  "pm5": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "PM5|gen|ass"}
+    ]
+  },
+  "pm6": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "PM6|gen|ass"}
+    ]
+  },
+  "pm7": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "PM7|gen|ass"}
+    ]
+  },
+  "pm8": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "PM8|gen_pointdeau|ass"}
+    ]
+  },
+  "pm9": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "PM9|gen|ass"}
+    ]
+  },
+  "pt1": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"min": 25000, "max": 150000},
+    "regles": [
+      {"attribut": "typeass", "valeur": "Zone de protection", "code": "PT1|gen_niveau1|ass_protection"},
+      {"attribut": "typeass", "valeur": "Zone de garde", "code": "PT1|gen_niveau1|ass_garde"}
+    ]
+  },
+  "pt2": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"min": 25000, "max": 150000},
+    "regles": [
+      {"attribut": "typeass", "valeur": "Zone primaire de dégagement", "code": "PT2|gen|ass_primaire_sol"},
+      {"attribut": "typeass", "valeur": "Zone secondaire de dégagement", "code": "PT2|gen|ass_secondaire_sol"},
+      {"attribut": "typeass", "valeur": "Zone spéciale de dégagement", "code": "PT2|gen|ass_speciale_sol"},
+      {"attribut": "typeass", "valeur": "Secteur de dégagement", "code": "PT2|gen|ass_secteur_sol"}
+    ]
+  },
+  "pt3": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "PT3|gen|ass"}
+    ]
+  },
+  "t1": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "T1|gen_passageniveau|ass"}
+    ]
+  },
+  "t2": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "T2|gen|ass_sol"}
+    ]
+  },
+  "t3": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "T3|gen|ass"}
+    ]
+  },
+  "t4": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "T4|gen|ass_sol"}
+    ]
+  },
+  "t5": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"min": 25000, "max": 150000},
+    "regles": [
+      {"code": "T5|gen|ass_sol"}
+    ]
+  },
+  "t5bis": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"min": 25000, "max": 150000},
+    "regles": [
+      {"code": "T5bis|gen|ass_sol", "remarque": "ajouté d'après le SLD de production (STYLES/SLDS/sup/sup/assiette_sup_s.sld)"}
+    ]
+  },
+  "t6": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "T6|gen|ass"}
+    ]
+  },
+  "t7": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "T7|gen|ass_sol"}
+    ]
+  },
+  "t9": {
+    "tables": ["assiette_sup_s"],
+    "echelle": {"max": 150000},
+    "regles": [
+      {"code": "T9|gen|ass_passage"}
+    ]
+  }
+}

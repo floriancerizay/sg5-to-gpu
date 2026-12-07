@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 5. Rendu de référence QGIS : applique les symboles des styles XML du CNIG (PLU_CNIG.xml…) aux couches de la grille
-de test (data/layer/compare.gpkg), en catégories sur le champ « symbole » (les QML ne sont pas lus), et écrit une
+de test (work/layer/compare.gpkg), en catégories sur le champ « symbole » (les QML ne sont pas lus), et écrit une
 image par couche, avec la même emprise et la même résolution que les rendus GeoServer.
 
 Lancé par bin/compare.py avec l'interpréteur PyQGIS (QGIS_PYTHON) : render_qgis.py <jobs.json>

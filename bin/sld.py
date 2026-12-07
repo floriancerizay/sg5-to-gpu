@@ -294,6 +294,17 @@ def sld_document(name, rules):
     return SLD_HEADER.format(name=escape(name)) + "\n".join(rules) + "\n" + SLD_FOOTER
 
 
+def pretty(text):
+    """SLD réindenté (2 espaces) : règles assemblées (CNIG, fragments de production à tabulations, commentaires de
+    balisage retirés) ramenées à une mise en forme unique. Le contenu texte n'est pas modifié."""
+    parser = etree.XMLParser(remove_blank_text=True, remove_comments=True)
+    root = etree.fromstring(text.encode("utf-8"), parser)
+    etree.indent(root, space="  ")
+    return etree.tostring(root, encoding="unicode", xml_declaration=False).join(
+        ['<?xml version="1.0" encoding="UTF-8"?>\n', "\n"]
+    )
+
+
 def _qname(el):
     q = etree.QName(el)
     prefix = "ogc" if q.namespace == NS_OGC else "sld"

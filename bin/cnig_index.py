@@ -7,8 +7,8 @@ attributs métier (typepsc/stypepsc, typeinf/stypeinf, typezone, suptype), libel
 style XML source et empreinte sha1 de son symbole.
 
 Usage :
-  bin/cnig_index.py                 écrit data/cnig_index.json (+ archive data/cnig_index.<sha>.json)
-  bin/cnig_index.py --since <sha>   + codes ajoutés / modifiés / supprimés depuis <sha> (data/cnig_diff.json)
+  bin/cnig_index.py                 écrit work/cnig_index.json (+ archive result/cnig_index.<sha>.json)
+  bin/cnig_index.py --since <sha>   + codes ajoutés / modifiés / supprimés depuis <sha> (work/cnig_diff.json)
 """
 
 import argparse
@@ -22,7 +22,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from config import CNIG_DIR, CNIG_GRILLES, CNIG_INDEX, ROOT, cnig_sha, read_json, write_json
+from config import CNIG_ARCHIVES, CNIG_DIR, CNIG_GRILLES, CNIG_INDEX, ROOT, cnig_sha, read_json, write_json
 
 # (famille, géométrie) → couche GPU
 GEOM_LAYER = {
@@ -235,14 +235,14 @@ def diff_index(old, new):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--since", help="SHA d'un index archivé (data/cnig_index.<sha>.json) à comparer")
+    ap.add_argument("--since", help="SHA d'un index archivé (result/cnig_index.<sha>.json) à comparer")
     args = ap.parse_args()
 
     index = build_index()
     CNIG_INDEX.parent.mkdir(parents=True, exist_ok=True)
     write_json(CNIG_INDEX, index)
     if index["sha"]:
-        write_json(CNIG_INDEX.with_name(f"cnig_index.{index['sha'][:7]}.json"), index)
+        write_json(CNIG_ARCHIVES / f"cnig_index.{index['sha'][:7]}.json", index)
 
     by_layer = {}
     for e in index["entries"]:
@@ -256,7 +256,7 @@ def main():
         print(f"   {domain:5} {layer:18} {len(entries):4} codes{note}")
 
     if args.since:
-        old = read_json(CNIG_INDEX.with_name(f"cnig_index.{args.since[:7]}.json"))
+        old = read_json(CNIG_ARCHIVES / f"cnig_index.{args.since[:7]}.json")
         diff = diff_index(old, index)
         diff_path = CNIG_INDEX.with_name("cnig_diff.json")
         write_json(diff_path, diff)

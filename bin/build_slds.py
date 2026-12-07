@@ -1,17 +1,16 @@
 #!/usr/bin/env python3
 """
-4. Assemblage des SLD par couche GPU, à partir des SLD par code (data/symbols/script) :
+4. Assemblage des SLD par couche GPU, à partir des SLD par code (work/symbols/script) :
 
-  data/slds/classiques/   organisation de STYLES/SLDS, notsup renommé du (du/<couche>_du|_psmv.sld, sup/<catégorie>/…) :
+  result/slds/classiques/  organisation de STYLES/SLDS, notsup → du (du/<couche>_du|_psmv.sld, sup/<catégorie>/…) :
                           filtres sur les attributs métier (typepsc/stypepsc, typeinf/stypeinf, typezone,
                           typesect, suptype), une seule variante par type / sous-type (la première), repli par
                           type (symbole tt-00) pour les sous-types absents du CNIG, étiquettes des zones sur
                           « libelle », règles de production conservées pour ce que le CNIG ne couvre pas
-  data/slds/symboles/     mêmes couches, filtres « symbole = code », toutes les variantes, étiquettes des zones
+  result/slds/symboles/     mêmes couches, filtres « symbole = code », toutes les variantes, étiquettes des zones
                           sur « typezone »
-  data/slds/img/          pictogrammes et tuiles référencés (URL : SLD_IMG_URL)
-  data/slds/fonts/        polices (marques et étiquettes)
-  data/slds/DIFFERENCES.md  écarts avec le CNIG et la production (échelles, variantes, règles conservées…)
+  work/svg/          pictogrammes et tuiles référencés (URL : SLD_IMG_URL)
+  result/slds/DIFFERENCES.md  écarts avec le CNIG et la production (échelles, variantes, règles conservées…)
 
 Échelles : celles de la production (STYLES/SLDS/README.md) — informations / prescriptions < 1:15 000 ; zones
 et secteurs : « lowscale » 1:15 000 – 1:150 000 (variante _pe du CNIG) et « highscale » < 1:15 000 (_ge) ;
@@ -22,7 +21,7 @@ Usage : bin/build_slds.py [--validate]   (--validate : publication d'essai sur l
 
 import argparse
 import copy
-import csv
+import functools
 import re
 import shutil
 import sys
@@ -36,14 +35,13 @@ import geoserver
 import sld
 from config import (
     CNIG_INDEX,
-    COUCHES_DIR,
-    FONTS_DIR,
     GEOSERVER_URL,
+    GPU_SOURCE,
     ROOT,
     SCRIPT_DIR,
     SLD_IMG_URL,
     SLDS_DIR,
-    STYLES_DIR,
+    SUP_FILE,
     SVG_DIR,
     read_json,
 )
@@ -119,7 +117,7 @@ def without_labels(syms):
 
 # --- images -------------------------------------------------------------------------------------
 
-USED_IMAGES = set()  # images référencées, copiées dans data/slds/img
+USED_IMAGES = set()  # images référencées par les SLD par couche (le reste de work/svg est élagué)
 
 
 def publish_hrefs(syms):
@@ -168,7 +166,7 @@ def rule(name, title, filter_inner, syms, scale, depth=4):
 
 def write(path, text):
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(text, encoding="utf-8")
+    path.write_text(sld.pretty(text) if path.suffix == ".sld" else text, encoding="utf-8")
 
 
 # --- règles de production -----------------------------------------------------------------------
@@ -198,7 +196,7 @@ def _branches(flt):
 def prod_rules(layer, covered_types, out_name):
     """Règles de production d'une couche non couvertes par le CNIG (type absent du style CNIG) : conservées, filtre
     réduit aux valeurs non couvertes ; règles d'exclusion (« autres ») abandonnées."""
-    path = STYLES_DIR / "data/du" / f"{layer}.sld"
+    path = GPU_SOURCE / "sld" / f"{layer}.sld"
     if not path.is_file():
         return []
     type_attr = KEYS[layer][0]
@@ -265,14 +263,14 @@ def build_du(index, styles):
                 classic, symbols = detail_rules(styled, styles, tattr, sattr, out_name)
             types = {e["attrs"].get(tattr) for e in styled}
             classic += prod_rules(layer, types, out_name)
-            write(SLDS_DIR / "classiques/du" / f"{out_name}.sld", sld.sld_document(layer, classic))
+            write(SLDS_DIR / "classiques/notsup" / f"{out_name}.sld", sld.sld_document(layer, classic))
             if symbols:
-                write(SLDS_DIR / "symboles/du" / f"{out_name}.sld", sld.sld_document(layer, symbols))
+                write(SLDS_DIR / "symboles/notsup" / f"{out_name}.sld", sld.sld_document(layer, symbols))
     for name in PROD_ONLY:
-        src = STYLES_DIR / "SLDS/notsup" / f"{name}.sld"
+        src = GPU_SOURCE / "sld" / f"{name}.sld"
         if src.is_file():
-            shutil.copyfile(src, SLDS_DIR / "classiques/du" / src.name)
-            NOTES["Couches reprises de la production"].append(f"du/{src.name}")
+            shutil.copyfile(src, SLDS_DIR / "classiques/notsup" / src.name)
+            NOTES["Couches reprises de la production"].append(f"notsup/{src.name}")
 
 
 def detail_rules(styled, styles, tattr, sattr, out_name):
@@ -339,7 +337,7 @@ def dual_scale_rules(styled, styles, layer, tattr):
 
 def prod_sup_fragment(suptype, table):
     """Règles de production d'une table SUP (entre <!--BEGIN--> et <!--END--> de STYLES/data/sup), ou None."""
-    path = STYLES_DIR / "data/sup" / suptype / f"{table}.xml"
+    path = GPU_SOURCE / "sld" / "sup" / suptype / f"{table}.xml"
     if not path.is_file():
         return None
     text = path.read_text(encoding="utf-8")
@@ -347,20 +345,45 @@ def prod_sup_fragment(suptype, table):
     return m.group(1).strip() if m else None
 
 
+@functools.cache
+def sup_data():
+    return read_json(SUP_FILE)
+
+
 def prod_sup_scale(suptype):
-    """(min, max) de la 1re règle de production d'assiette surfacique d'un suptype."""
-    frag = prod_sup_fragment(suptype, "assiette_sup_s") or ""
-    mn = re.search(r"MinScaleDenominator>\s*([\d.]+)", frag)
-    mx = re.search(r"MaxScaleDenominator>\s*([\d.]+)", frag)
-    return (mn.group(1) if mn else None, mx.group(1) if mx else None)
+    """(min, max) des échelles de l'assiette surfacique d'un suptype (source/gpu/sup.json), None si absentes."""
+    scale = sup_data().get(suptype, {}).get("echelle", {})
+    return (scale.get("min"), scale.get("max"))
+
+
+def natural(value):
+    """Clé de tri naturel : A2 < A10, T5 < T5bis."""
+    return [int(x) if x.isdigit() else x.lower() for x in re.split(r"(\d+)", value)]
+
+
+def sup_layers():
+    """Couches SUP de source/gpu/CouchesWMS.json → [(nom, [suptype en minuscules])] : chaque nœud de l'arbre est une
+    couche, ses tables sont celles de ses descendants (tri naturel : A2 < A10, T5 < T5bis)."""
+    root = next(n for n in read_json(GPU_SOURCE / "CouchesWMS.json") if n["domaine"] == "sup")
+    layers = []
+
+    def walk(node):
+        tables = list(node.get("tables", []))
+        for child in node.get("childs", []):
+            tables += walk(child)
+        if node.get("childs"):
+            tables = sorted(set(tables), key=natural)
+        layers.append((node["nom"], [t.lower() for t in tables]))
+        return tables
+
+    walk(root)
+    return layers
 
 
 def build_sup(index, styles, sup_rules):
-    """Couches SUP par catégorie (COUCHES/CouchesWMS.csv) et table : règles d'assiette CNIG pour les assiettes
+    """Couches SUP par catégorie (source/gpu/CouchesWMS.json) et table : règles d'assiette CNIG pour les assiettes
     surfaciques (classiques), une règle par code (symboles), fragments de production pour le reste."""
-    categories = read_json(COUCHES_DIR / "supByCategory.json")
-    with open(COUCHES_DIR / "CouchesWMS.csv", encoding="utf-8") as f:
-        rows = [r for r in csv.DictReader(f, delimiter=";") if r["domaine"] == "sup"]
+    categories = {suptype: sup["tables"] for suptype, sup in sup_data().items()}
     cnig = {}
     for r in sup_rules:
         cnig.setdefault(r["suptype"], []).append(r)
@@ -368,9 +391,7 @@ def build_sup(index, styles, sup_rules):
     for e in index:
         if e["domain"] == "sup":
             codes.setdefault(e["attrs"]["suptype"], []).append(e)
-    for row in rows:
-        base = row["nom"]
-        suptypes = [s.strip().lower() for s in row["tables_sup_cat"].split(",") if s.strip()]
+    for base, suptypes in sup_layers():
         for table in SUP_TABLES:
             members = [s for s in suptypes if table in categories.get(s, [])]
             if not members:
@@ -414,14 +435,16 @@ def _and(conditions):
 # --- images, polices, différences, validation ---------------------------------------------------
 
 
-def copy_resources():
-    """Images référencées et polices, à déployer avec les SLD."""
-    (SLDS_DIR / "img").mkdir(parents=True, exist_ok=True)
-    for name in sorted(USED_IMAGES):
-        shutil.copyfile(SVG_DIR / name, SLDS_DIR / "img" / name)
-    (SLDS_DIR / "fonts").mkdir(parents=True, exist_ok=True)
-    for f in FONTS_DIR.glob("*"):
-        shutil.copyfile(f, SLDS_DIR / "fonts" / f.name)
+def prune_images():
+    """Images de work/svg à déployer avec les SLD : seulement celles que référence un SLD produit (SLD par
+    couche, ou SLD par code que la planche publie sur GeoServer)."""
+    referenced = set(USED_IMAGES)
+    for root in (SLDS_DIR, SCRIPT_DIR):
+        for f in root.rglob("*.sld"):
+            referenced |= {h.rsplit("/", 1)[-1] for h in re.findall(r'href="([^"?]+)', f.read_text(encoding="utf-8"))}
+    for f in SVG_DIR.glob("*"):
+        if f.name not in referenced:
+            f.unlink()
 
 
 def write_differences():
@@ -429,7 +452,7 @@ def write_differences():
         "# Différences avec le CNIG et la production",
         "",
         "Généré par `bin/build_slds.py`. Images : `" + SLD_IMG_URL + "` (dossier `img/` à y déployer), "
-        "polices : dossier `fonts/` (à installer dans `styles/fonts` de GeoServer).",
+        "polices : `source/fonts/` (à installer dans `styles/fonts` de GeoServer).",
         "",
     ]
     for title, items in NOTES.items():
@@ -465,9 +488,13 @@ def main():
     index, styles, sup_rules = load()
     build_du(index, styles)
     build_sup(index, styles, sup_rules)
-    for name in ("assiette_sup_l", "assiette_sup_p"):  # assiettes non surfaciques : pas de style CNIG
-        NOTES["Couches reprises de la production"].append(f"sup/*/{name}.sld (fragments STYLES/data/sup)")
-    copy_resources()
+    for fragment in sorted(
+        (GPU_SOURCE / "sld" / "sup").glob("*/assiette_sup_[lp].xml")
+    ):  # non surfaciques : pas de style CNIG
+        NOTES["Couches reprises de la production"].append(
+            f"sup/*/{fragment.stem}.sld : {fragment.parent.name} (fragment source/gpu/sld/sup, pas de symbole CNIG)"
+        )
+    prune_images()
     write_differences()
     n = {d: len(list((SLDS_DIR / d).rglob("*.sld"))) for d in ("classiques", "symboles")}
     print(

@@ -1,0 +1,9628 @@
+{
+ "info_lin_du": [
+  {
+   "rule": "16-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "19-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "19-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-autres",
+   "status": "couverte",
+   "matched": 3,
+   "lost": []
+  },
+  {
+   "rule": "19-autres",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "22-autres",
+   "status": "couverte",
+   "matched": 3,
+   "lost": []
+  },
+  {
+   "rule": "99-autres",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "08",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "14",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "27",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  }
+ ],
+ "info_lin_psmv": [
+  {
+   "rule": "16-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "19-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "19-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-autres",
+   "status": "couverte",
+   "matched": 3,
+   "lost": []
+  },
+  {
+   "rule": "19-autres",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "22-autres",
+   "status": "couverte",
+   "matched": 3,
+   "lost": []
+  },
+  {
+   "rule": "99-autres",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "08",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "14",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "27",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  }
+ ],
+ "info_pct_du": [
+  {
+   "rule": "16-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "19-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "19-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-autres",
+   "status": "couverte",
+   "matched": 3,
+   "lost": []
+  },
+  {
+   "rule": "19-autres",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "99-autres",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "27",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "70",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  }
+ ],
+ "info_pct_psmv": [
+  {
+   "rule": "16-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "19-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "19-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "70-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-autres",
+   "status": "couverte",
+   "matched": 3,
+   "lost": []
+  },
+  {
+   "rule": "19-autres",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "70-autres",
+   "status": "couverte",
+   "matched": 3,
+   "lost": []
+  },
+  {
+   "rule": "99-autres",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "27",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  }
+ ],
+ "info_surf_du": [
+  {
+   "rule": "02-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "04-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "04-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "08-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "09-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "10-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "11-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "12-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "13-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "14-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "17-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "19-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "19-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "20-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "21-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "23-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "25-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "27-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "30-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "32-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "33-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "34-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "35-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "36-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "37-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "38-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "42-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "42-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "42-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "42-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "45-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "97-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "98-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "03-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "04-autres",
+   "status": "couverte",
+   "matched": 3,
+   "lost": []
+  },
+  {
+   "rule": "05-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "07-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "08-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "09-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "10-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "11-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "12-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "13-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "14-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "16-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "17-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "19-autres",
+   "status": "couverte",
+   "matched": 3,
+   "lost": []
+  },
+  {
+   "rule": "20-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "21-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "22-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "23-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "25-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "27-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "30-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "31-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "32-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "33-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "34-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "35-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "36-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "37-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "38-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "39-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "40-autres",
+   "status": "couverte",
+   "matched": 3,
+   "lost": []
+  },
+  {
+   "rule": "41-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "42-autres",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "44-autres",
+   "status": "couverte",
+   "matched": 3,
+   "lost": []
+  },
+  {
+   "rule": "45-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "97-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "98-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "99-autres",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "01-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "06",
+   "status": "couverte",
+   "matched": 5,
+   "lost": []
+  },
+  {
+   "rule": "15",
+   "status": "couverte",
+   "matched": 5,
+   "lost": []
+  },
+  {
+   "rule": "18",
+   "status": "couverte",
+   "matched": 5,
+   "lost": []
+  },
+  {
+   "rule": "24",
+   "status": "couverte",
+   "matched": 5,
+   "lost": []
+  },
+  {
+   "rule": "26",
+   "status": "couverte",
+   "matched": 5,
+   "lost": []
+  },
+  {
+   "rule": "28",
+   "status": "couverte",
+   "matched": 5,
+   "lost": []
+  },
+  {
+   "rule": "29",
+   "status": "couverte",
+   "matched": 5,
+   "lost": []
+  },
+  {
+   "rule": "70",
+   "status": "couverte",
+   "matched": 5,
+   "lost": []
+  }
+ ],
+ "info_surf_psmv": [
+  {
+   "rule": "01-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "04-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "04-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "08-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "09-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "10-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "11-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "12-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "13-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "14-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "17-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "19-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "19-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "20-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "21-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "23-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "25-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "27-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "30-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "32-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "33-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "34-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "35-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "36-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "37-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "38-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "42-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "42-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "42-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "42-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "45-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "70-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "97-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "98-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "02-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "03-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "04-autres",
+   "status": "couverte",
+   "matched": 3,
+   "lost": []
+  },
+  {
+   "rule": "05-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "07-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "08-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "09-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "10-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "11-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "12-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "13-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "14-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "16-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "17-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "19-autres",
+   "status": "couverte",
+   "matched": 3,
+   "lost": []
+  },
+  {
+   "rule": "20-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "21-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "22-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "23-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "25-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "27-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "30-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "31-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "32-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "33-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "34-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "35-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "36-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "37-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "38-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "39-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "40-autres",
+   "status": "couverte",
+   "matched": 3,
+   "lost": []
+  },
+  {
+   "rule": "41-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "42-autres",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "44-autres",
+   "status": "couverte",
+   "matched": 3,
+   "lost": []
+  },
+  {
+   "rule": "45-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "70-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "97-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "98-autres",
+   "status": "couverte",
+   "matched": 4,
+   "lost": []
+  },
+  {
+   "rule": "99-autres",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "06",
+   "status": "couverte",
+   "matched": 5,
+   "lost": []
+  },
+  {
+   "rule": "15",
+   "status": "couverte",
+   "matched": 5,
+   "lost": []
+  },
+  {
+   "rule": "18",
+   "status": "couverte",
+   "matched": 5,
+   "lost": []
+  },
+  {
+   "rule": "24",
+   "status": "couverte",
+   "matched": 5,
+   "lost": []
+  },
+  {
+   "rule": "26",
+   "status": "couverte",
+   "matched": 5,
+   "lost": []
+  },
+  {
+   "rule": "28",
+   "status": "couverte",
+   "matched": 5,
+   "lost": []
+  },
+  {
+   "rule": "29",
+   "status": "couverte",
+   "matched": 5,
+   "lost": []
+  }
+ ],
+ "prescription_lin_du": [
+  {
+   "rule": "01-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-06",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-08",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "24-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "24-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "24-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "24-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "24-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "25-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "25-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "25-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "28-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "28-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-06",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-07",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-08",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "33-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "34-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "35-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "37-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "37-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "37-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-97",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-97",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "48-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "48-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "50-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "51-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "52-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "53-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-06",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-07",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-08",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-09",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-10",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-autres",
+   "status": "couverte",
+   "matched": 10,
+   "lost": []
+  },
+  {
+   "rule": "02-autres",
+   "status": "couverte",
+   "matched": 11,
+   "lost": []
+  },
+  {
+   "rule": "05-autres",
+   "status": "couverte",
+   "matched": 6,
+   "lost": []
+  },
+  {
+   "rule": "07-autres",
+   "status": "couverte",
+   "matched": 8,
+   "lost": []
+  },
+  {
+   "rule": "15-autres",
+   "status": "couverte",
+   "matched": 9,
+   "lost": []
+  },
+  {
+   "rule": "22-autres",
+   "status": "couverte",
+   "matched": 9,
+   "lost": []
+  },
+  {
+   "rule": "24-autres",
+   "status": "couverte",
+   "matched": 9,
+   "lost": []
+  },
+  {
+   "rule": "25-autres",
+   "status": "couverte",
+   "matched": 11,
+   "lost": []
+  },
+  {
+   "rule": "28-autres",
+   "status": "couverte",
+   "matched": 12,
+   "lost": []
+  },
+  {
+   "rule": "31-autres",
+   "status": "couverte",
+   "matched": 5,
+   "lost": []
+  },
+  {
+   "rule": "33-autres",
+   "status": "couverte",
+   "matched": 13,
+   "lost": []
+  },
+  {
+   "rule": "34-autres",
+   "status": "couverte",
+   "matched": 13,
+   "lost": []
+  },
+  {
+   "rule": "35-autres",
+   "status": "couverte",
+   "matched": 13,
+   "lost": []
+  },
+  {
+   "rule": "37-autres",
+   "status": "couverte",
+   "matched": 11,
+   "lost": []
+  },
+  {
+   "rule": "39-autres",
+   "status": "couverte",
+   "matched": 9,
+   "lost": []
+  },
+  {
+   "rule": "40-autres",
+   "status": "couverte",
+   "matched": 9,
+   "lost": []
+  },
+  {
+   "rule": "41-autres",
+   "status": "couverte",
+   "matched": 9,
+   "lost": []
+  },
+  {
+   "rule": "43-autres",
+   "status": "couverte",
+   "matched": 10,
+   "lost": []
+  },
+  {
+   "rule": "44-autres",
+   "status": "couverte",
+   "matched": 7,
+   "lost": []
+  },
+  {
+   "rule": "47-autres",
+   "status": "couverte",
+   "matched": 8,
+   "lost": []
+  },
+  {
+   "rule": "48-autres",
+   "status": "couverte",
+   "matched": 12,
+   "lost": []
+  },
+  {
+   "rule": "50-autres",
+   "status": "couverte",
+   "matched": 13,
+   "lost": []
+  },
+  {
+   "rule": "51-autres",
+   "status": "couverte",
+   "matched": 13,
+   "lost": []
+  },
+  {
+   "rule": "52-autres",
+   "status": "couverte",
+   "matched": 13,
+   "lost": []
+  },
+  {
+   "rule": "53-autres",
+   "status": "couverte",
+   "matched": 13,
+   "lost": []
+  },
+  {
+   "rule": "99-autres",
+   "status": "couverte",
+   "matched": 3,
+   "lost": []
+  },
+  {
+   "rule": "05",
+   "status": "couverte",
+   "matched": 14,
+   "lost": []
+  },
+  {
+   "rule": "18",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "30",
+   "status": "couverte",
+   "matched": 14,
+   "lost": []
+  },
+  {
+   "rule": "97-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  }
+ ],
+ "prescription_lin_psmv": [
+  {
+   "rule": "01-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-06",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-08",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-53",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-55",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-56",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-59",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-64",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-50",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-51",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "24-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "24-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "24-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "24-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "24-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "24-50",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "25-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "25-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "25-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "28-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "28-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-06",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-07",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-08",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "33-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "34-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "35-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "37-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "37-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "37-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-50",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-51",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-52",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-97",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-97",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "48-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "48-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "50-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "51-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "52-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "53-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-06",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-07",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-08",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-09",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-10",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-autres",
+   "status": "couverte",
+   "matched": 18,
+   "lost": []
+  },
+  {
+   "rule": "02-autres",
+   "status": "couverte",
+   "matched": 19,
+   "lost": []
+  },
+  {
+   "rule": "05-autres",
+   "status": "couverte",
+   "matched": 14,
+   "lost": []
+  },
+  {
+   "rule": "07-autres",
+   "status": "couverte",
+   "matched": 23,
+   "lost": []
+  },
+  {
+   "rule": "15-autres",
+   "status": "couverte",
+   "matched": 15,
+   "lost": []
+  },
+  {
+   "rule": "22-autres",
+   "status": "couverte",
+   "matched": 17,
+   "lost": []
+  },
+  {
+   "rule": "24-autres",
+   "status": "couverte",
+   "matched": 16,
+   "lost": []
+  },
+  {
+   "rule": "25-autres",
+   "status": "couverte",
+   "matched": 19,
+   "lost": []
+  },
+  {
+   "rule": "28-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "31-autres",
+   "status": "couverte",
+   "matched": 13,
+   "lost": []
+  },
+  {
+   "rule": "33-autres",
+   "status": "couverte",
+   "matched": 21,
+   "lost": []
+  },
+  {
+   "rule": "34-autres",
+   "status": "couverte",
+   "matched": 21,
+   "lost": []
+  },
+  {
+   "rule": "35-autres",
+   "status": "couverte",
+   "matched": 21,
+   "lost": []
+  },
+  {
+   "rule": "37-autres",
+   "status": "couverte",
+   "matched": 19,
+   "lost": []
+  },
+  {
+   "rule": "39-autres",
+   "status": "couverte",
+   "matched": 14,
+   "lost": []
+  },
+  {
+   "rule": "40-autres",
+   "status": "couverte",
+   "matched": 17,
+   "lost": []
+  },
+  {
+   "rule": "41-autres",
+   "status": "couverte",
+   "matched": 17,
+   "lost": []
+  },
+  {
+   "rule": "43-autres",
+   "status": "couverte",
+   "matched": 18,
+   "lost": []
+  },
+  {
+   "rule": "44-autres",
+   "status": "couverte",
+   "matched": 15,
+   "lost": []
+  },
+  {
+   "rule": "47-autres",
+   "status": "couverte",
+   "matched": 16,
+   "lost": []
+  },
+  {
+   "rule": "48-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "50-autres",
+   "status": "couverte",
+   "matched": 21,
+   "lost": []
+  },
+  {
+   "rule": "51-autres",
+   "status": "couverte",
+   "matched": 21,
+   "lost": []
+  },
+  {
+   "rule": "52-autres",
+   "status": "couverte",
+   "matched": 21,
+   "lost": []
+  },
+  {
+   "rule": "53-autres",
+   "status": "couverte",
+   "matched": 21,
+   "lost": []
+  },
+  {
+   "rule": "99-autres",
+   "status": "couverte",
+   "matched": 11,
+   "lost": []
+  },
+  {
+   "rule": "05",
+   "status": "couverte",
+   "matched": 22,
+   "lost": []
+  },
+  {
+   "rule": "18",
+   "status": "couverte",
+   "matched": 28,
+   "lost": []
+  },
+  {
+   "rule": "30",
+   "status": "couverte",
+   "matched": 22,
+   "lost": []
+  },
+  {
+   "rule": "97-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  }
+ ],
+ "prescription_pct_du": [
+  {
+   "rule": "01-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-06",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-08",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "25-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "25-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "25-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "28-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "28-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-06",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-07",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-08",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "34-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-97",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-97",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "48-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "48-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "50-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "51-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "52-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-06",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-07",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-08",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-09",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-10",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-autres",
+   "status": "couverte",
+   "matched": 10,
+   "lost": []
+  },
+  {
+   "rule": "02-autres",
+   "status": "couverte",
+   "matched": 11,
+   "lost": []
+  },
+  {
+   "rule": "03-autres",
+   "status": "couverte",
+   "matched": 10,
+   "lost": []
+  },
+  {
+   "rule": "05-autres",
+   "status": "couverte",
+   "matched": 6,
+   "lost": []
+  },
+  {
+   "rule": "07-autres",
+   "status": "couverte",
+   "matched": 8,
+   "lost": []
+  },
+  {
+   "rule": "15-autres",
+   "status": "couverte",
+   "matched": 9,
+   "lost": []
+  },
+  {
+   "rule": "16-autres",
+   "status": "couverte",
+   "matched": 8,
+   "lost": []
+  },
+  {
+   "rule": "22-autres",
+   "status": "couverte",
+   "matched": 9,
+   "lost": []
+  },
+  {
+   "rule": "25-autres",
+   "status": "couverte",
+   "matched": 11,
+   "lost": []
+  },
+  {
+   "rule": "28-autres",
+   "status": "couverte",
+   "matched": 12,
+   "lost": []
+  },
+  {
+   "rule": "31-autres",
+   "status": "couverte",
+   "matched": 5,
+   "lost": []
+  },
+  {
+   "rule": "34-autres",
+   "status": "couverte",
+   "matched": 13,
+   "lost": []
+  },
+  {
+   "rule": "39-autres",
+   "status": "couverte",
+   "matched": 9,
+   "lost": []
+  },
+  {
+   "rule": "40-autres",
+   "status": "couverte",
+   "matched": 9,
+   "lost": []
+  },
+  {
+   "rule": "41-autres",
+   "status": "couverte",
+   "matched": 9,
+   "lost": []
+  },
+  {
+   "rule": "43-autres",
+   "status": "couverte",
+   "matched": 10,
+   "lost": []
+  },
+  {
+   "rule": "47-autres",
+   "status": "couverte",
+   "matched": 8,
+   "lost": []
+  },
+  {
+   "rule": "48-autres",
+   "status": "couverte",
+   "matched": 12,
+   "lost": []
+  },
+  {
+   "rule": "50-autres",
+   "status": "couverte",
+   "matched": 13,
+   "lost": []
+  },
+  {
+   "rule": "51-autres",
+   "status": "couverte",
+   "matched": 13,
+   "lost": []
+  },
+  {
+   "rule": "52-autres",
+   "status": "couverte",
+   "matched": 13,
+   "lost": []
+  },
+  {
+   "rule": "99-autres",
+   "status": "couverte",
+   "matched": 3,
+   "lost": []
+  },
+  {
+   "rule": "18",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "97",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  }
+ ],
+ "prescription_pct_psmv": [
+  {
+   "rule": "01-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-50",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-06",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-08",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-51",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-54",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-60",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-63",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "25-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "25-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "25-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "28-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "28-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-06",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-07",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-08",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "34-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-97",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-50",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-97",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "48-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "48-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "50-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "51-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "52-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-06",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-07",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-08",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-09",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-10",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-autres",
+   "status": "couverte",
+   "matched": 15,
+   "lost": []
+  },
+  {
+   "rule": "02-autres",
+   "status": "couverte",
+   "matched": 16,
+   "lost": []
+  },
+  {
+   "rule": "03-autres",
+   "status": "couverte",
+   "matched": 14,
+   "lost": []
+  },
+  {
+   "rule": "05-autres",
+   "status": "couverte",
+   "matched": 11,
+   "lost": []
+  },
+  {
+   "rule": "07-autres",
+   "status": "couverte",
+   "matched": 24,
+   "lost": []
+  },
+  {
+   "rule": "15-autres",
+   "status": "couverte",
+   "matched": 14,
+   "lost": []
+  },
+  {
+   "rule": "16-autres",
+   "status": "couverte",
+   "matched": 13,
+   "lost": []
+  },
+  {
+   "rule": "22-autres",
+   "status": "couverte",
+   "matched": 14,
+   "lost": []
+  },
+  {
+   "rule": "25-autres",
+   "status": "couverte",
+   "matched": 16,
+   "lost": []
+  },
+  {
+   "rule": "28-autres",
+   "status": "couverte",
+   "matched": 17,
+   "lost": []
+  },
+  {
+   "rule": "31-autres",
+   "status": "couverte",
+   "matched": 10,
+   "lost": []
+  },
+  {
+   "rule": "34-autres",
+   "status": "couverte",
+   "matched": 18,
+   "lost": []
+  },
+  {
+   "rule": "39-autres",
+   "status": "couverte",
+   "matched": 15,
+   "lost": []
+  },
+  {
+   "rule": "40-autres",
+   "status": "couverte",
+   "matched": 13,
+   "lost": []
+  },
+  {
+   "rule": "41-autres",
+   "status": "couverte",
+   "matched": 14,
+   "lost": []
+  },
+  {
+   "rule": "43-autres",
+   "status": "couverte",
+   "matched": 15,
+   "lost": []
+  },
+  {
+   "rule": "47-autres",
+   "status": "couverte",
+   "matched": 13,
+   "lost": []
+  },
+  {
+   "rule": "48-autres",
+   "status": "couverte",
+   "matched": 17,
+   "lost": []
+  },
+  {
+   "rule": "50-autres",
+   "status": "couverte",
+   "matched": 18,
+   "lost": []
+  },
+  {
+   "rule": "51-autres",
+   "status": "couverte",
+   "matched": 18,
+   "lost": []
+  },
+  {
+   "rule": "52-autres",
+   "status": "couverte",
+   "matched": 18,
+   "lost": []
+  },
+  {
+   "rule": "99-autres",
+   "status": "couverte",
+   "matched": 8,
+   "lost": []
+  },
+  {
+   "rule": "18",
+   "status": "couverte",
+   "matched": 25,
+   "lost": []
+  },
+  {
+   "rule": "97",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  }
+ ],
+ "prescription_surf_du": [
+  {
+   "rule": "01-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "04-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-06",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-07",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-08",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "08-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "13-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "14-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "17-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-06",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-07",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-08",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-09",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-10",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-11",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-12",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-13",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-14",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-15",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-16",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-17",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "19-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "20-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "23-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "24-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "24-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "24-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "24-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "24-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "25-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "25-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "25-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "26-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "26-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "27-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "28-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "28-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "29-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "29-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "29-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "30-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "30-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "30-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "30-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "30-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-06",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-07",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-08",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "32-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "33-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "34-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "35-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "36-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "37-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "37-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "37-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "38-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "38-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "38-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "38-97",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "38-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-97",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-97",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "42-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "45-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "46-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "48-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "48-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "49-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "49-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "49-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "50-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "51-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "52-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "53-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "54-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "54-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "55-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "55-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "56-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "97-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "97-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-06",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-07",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-08",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-09",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-10",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-autres",
+   "status": "couverte",
+   "matched": 17,
+   "lost": []
+  },
+  {
+   "rule": "02-autres",
+   "status": "couverte",
+   "matched": 18,
+   "lost": []
+  },
+  {
+   "rule": "03-autres",
+   "status": "couverte",
+   "matched": 17,
+   "lost": []
+  },
+  {
+   "rule": "04-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "05-autres",
+   "status": "couverte",
+   "matched": 12,
+   "lost": []
+  },
+  {
+   "rule": "07-autres",
+   "status": "couverte",
+   "matched": 15,
+   "lost": []
+  },
+  {
+   "rule": "08-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "13-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "14-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "15-autres",
+   "status": "couverte",
+   "matched": 16,
+   "lost": []
+  },
+  {
+   "rule": "16-autres",
+   "status": "couverte",
+   "matched": 15,
+   "lost": []
+  },
+  {
+   "rule": "17-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "18-autres",
+   "status": "couverte",
+   "matched": 3,
+   "lost": []
+  },
+  {
+   "rule": "19-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "20-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "22-autres",
+   "status": "couverte",
+   "matched": 16,
+   "lost": []
+  },
+  {
+   "rule": "23-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "24-autres",
+   "status": "couverte",
+   "matched": 16,
+   "lost": []
+  },
+  {
+   "rule": "25-autres",
+   "status": "couverte",
+   "matched": 18,
+   "lost": []
+  },
+  {
+   "rule": "26-autres",
+   "status": "couverte",
+   "matched": 19,
+   "lost": []
+  },
+  {
+   "rule": "27-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "28-autres",
+   "status": "couverte",
+   "matched": 19,
+   "lost": []
+  },
+  {
+   "rule": "29-autres",
+   "status": "couverte",
+   "matched": 18,
+   "lost": []
+  },
+  {
+   "rule": "30-autres",
+   "status": "couverte",
+   "matched": 16,
+   "lost": []
+  },
+  {
+   "rule": "31-autres",
+   "status": "couverte",
+   "matched": 12,
+   "lost": []
+  },
+  {
+   "rule": "32-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "33-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "34-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "35-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "36-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "37-autres",
+   "status": "couverte",
+   "matched": 18,
+   "lost": []
+  },
+  {
+   "rule": "38-autres",
+   "status": "couverte",
+   "matched": 16,
+   "lost": []
+  },
+  {
+   "rule": "39-autres",
+   "status": "couverte",
+   "matched": 16,
+   "lost": []
+  },
+  {
+   "rule": "40-autres",
+   "status": "couverte",
+   "matched": 16,
+   "lost": []
+  },
+  {
+   "rule": "41-autres",
+   "status": "couverte",
+   "matched": 16,
+   "lost": []
+  },
+  {
+   "rule": "42-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "43-autres",
+   "status": "couverte",
+   "matched": 17,
+   "lost": []
+  },
+  {
+   "rule": "44-autres",
+   "status": "couverte",
+   "matched": 14,
+   "lost": []
+  },
+  {
+   "rule": "45-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "46-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "47-autres",
+   "status": "couverte",
+   "matched": 15,
+   "lost": []
+  },
+  {
+   "rule": "48-autres",
+   "status": "couverte",
+   "matched": 19,
+   "lost": []
+  },
+  {
+   "rule": "49-autres",
+   "status": "couverte",
+   "matched": 18,
+   "lost": []
+  },
+  {
+   "rule": "50-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "51-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "52-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "53-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "54-autres",
+   "status": "couverte",
+   "matched": 19,
+   "lost": []
+  },
+  {
+   "rule": "55-autres",
+   "status": "couverte",
+   "matched": 19,
+   "lost": []
+  },
+  {
+   "rule": "56-autres",
+   "status": "couverte",
+   "matched": 20,
+   "lost": []
+  },
+  {
+   "rule": "97-autres",
+   "status": "couverte",
+   "matched": 19,
+   "lost": []
+  },
+  {
+   "rule": "99-autres",
+   "status": "couverte",
+   "matched": 10,
+   "lost": []
+  },
+  {
+   "rule": "05",
+   "status": "couverte",
+   "matched": 84,
+   "lost": []
+  },
+  {
+   "rule": "06",
+   "status": "couverte",
+   "matched": 21,
+   "lost": []
+  }
+ ],
+ "prescription_surf_psmv": [
+  {
+   "rule": "01-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-50",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-51",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "04-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-06",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-07",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "05-08",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-50",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-51",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-52",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-57",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-58",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-61",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-62",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-65",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-66",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-67",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-68",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "07-69",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "08-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "13-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "14-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-50",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-51",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "15-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "16-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "17-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-06",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-07",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-08",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-09",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-10",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-11",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-12",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-13",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-14",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-15",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "18-16",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "19-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "20-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "22-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "23-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "24-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "24-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "24-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "24-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "24-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "25-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "25-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "25-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "26-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "26-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "27-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "28-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "28-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "29-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "29-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "29-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "30-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "30-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "30-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "30-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "30-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-06",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-07",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "31-08",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "32-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "33-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "34-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "35-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "36-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "37-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "37-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "37-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "38-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "38-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "38-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "38-97",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "38-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-50",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-51",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-52",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-97",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "39-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-97",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "40-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "41-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "42-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-50",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "43-51",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "44-98",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "45-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "46-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "47-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "48-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "48-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "49-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "49-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "49-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "50-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "51-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "52-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "53-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "54-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "54-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "55-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "55-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "56-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "97-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "97-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-00",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-01",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-02",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-03",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-04",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-05",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-06",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-07",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-08",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-09",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-10",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-autres",
+   "status": "couverte",
+   "matched": 28,
+   "lost": []
+  },
+  {
+   "rule": "02-autres",
+   "status": "couverte",
+   "matched": 29,
+   "lost": []
+  },
+  {
+   "rule": "03-autres",
+   "status": "couverte",
+   "matched": 26,
+   "lost": []
+  },
+  {
+   "rule": "04-autres",
+   "status": "couverte",
+   "matched": 31,
+   "lost": []
+  },
+  {
+   "rule": "05-autres",
+   "status": "couverte",
+   "matched": 23,
+   "lost": []
+  },
+  {
+   "rule": "07-autres",
+   "status": "couverte",
+   "matched": 22,
+   "lost": []
+  },
+  {
+   "rule": "08-autres",
+   "status": "couverte",
+   "matched": 31,
+   "lost": []
+  },
+  {
+   "rule": "13-autres",
+   "status": "couverte",
+   "matched": 31,
+   "lost": []
+  },
+  {
+   "rule": "14-autres",
+   "status": "couverte",
+   "matched": 31,
+   "lost": []
+  },
+  {
+   "rule": "15-autres",
+   "status": "couverte",
+   "matched": 25,
+   "lost": []
+  },
+  {
+   "rule": "16-autres",
+   "status": "couverte",
+   "matched": 26,
+   "lost": []
+  },
+  {
+   "rule": "17-autres",
+   "status": "couverte",
+   "matched": 31,
+   "lost": []
+  },
+  {
+   "rule": "18-autres",
+   "status": "couverte",
+   "matched": 15,
+   "lost": []
+  },
+  {
+   "rule": "19-autres",
+   "status": "couverte",
+   "matched": 31,
+   "lost": []
+  },
+  {
+   "rule": "20-autres",
+   "status": "couverte",
+   "matched": 31,
+   "lost": []
+  },
+  {
+   "rule": "22-autres",
+   "status": "couverte",
+   "matched": 27,
+   "lost": []
+  },
+  {
+   "rule": "23-autres",
+   "status": "couverte",
+   "matched": 31,
+   "lost": []
+  },
+  {
+   "rule": "24-autres",
+   "status": "couverte",
+   "matched": 27,
+   "lost": []
+  },
+  {
+   "rule": "25-autres",
+   "status": "couverte",
+   "matched": 29,
+   "lost": []
+  },
+  {
+   "rule": "26-autres",
+   "status": "couverte",
+   "matched": 30,
+   "lost": []
+  },
+  {
+   "rule": "27-autres",
+   "status": "couverte",
+   "matched": 31,
+   "lost": []
+  },
+  {
+   "rule": "28-autres",
+   "status": "couverte",
+   "matched": 30,
+   "lost": []
+  },
+  {
+   "rule": "29-autres",
+   "status": "couverte",
+   "matched": 29,
+   "lost": []
+  },
+  {
+   "rule": "30-autres",
+   "status": "couverte",
+   "matched": 27,
+   "lost": []
+  },
+  {
+   "rule": "31-autres",
+   "status": "couverte",
+   "matched": 23,
+   "lost": []
+  },
+  {
+   "rule": "32-autres",
+   "status": "couverte",
+   "matched": 31,
+   "lost": []
+  },
+  {
+   "rule": "33-autres",
+   "status": "couverte",
+   "matched": 31,
+   "lost": []
+  },
+  {
+   "rule": "34-autres",
+   "status": "couverte",
+   "matched": 31,
+   "lost": []
+  },
+  {
+   "rule": "35-autres",
+   "status": "couverte",
+   "matched": 31,
+   "lost": []
+  },
+  {
+   "rule": "36-autres",
+   "status": "couverte",
+   "matched": 31,
+   "lost": []
+  },
+  {
+   "rule": "37-autres",
+   "status": "couverte",
+   "matched": 29,
+   "lost": []
+  },
+  {
+   "rule": "38-autres",
+   "status": "couverte",
+   "matched": 27,
+   "lost": []
+  },
+  {
+   "rule": "39-autres",
+   "status": "couverte",
+   "matched": 24,
+   "lost": []
+  },
+  {
+   "rule": "40-autres",
+   "status": "couverte",
+   "matched": 27,
+   "lost": []
+  },
+  {
+   "rule": "41-autres",
+   "status": "couverte",
+   "matched": 27,
+   "lost": []
+  },
+  {
+   "rule": "42-autres",
+   "status": "couverte",
+   "matched": 31,
+   "lost": []
+  },
+  {
+   "rule": "43-autres",
+   "status": "couverte",
+   "matched": 26,
+   "lost": []
+  },
+  {
+   "rule": "44-autres",
+   "status": "couverte",
+   "matched": 25,
+   "lost": []
+  },
+  {
+   "rule": "45-autres",
+   "status": "couverte",
+   "matched": 31,
+   "lost": []
+  },
+  {
+   "rule": "46-autres",
+   "status": "couverte",
+   "matched": 31,
+   "lost": []
+  },
+  {
+   "rule": "47-autres",
+   "status": "couverte",
+   "matched": 26,
+   "lost": []
+  },
+  {
+   "rule": "48-autres",
+   "status": "couverte",
+   "matched": 30,
+   "lost": []
+  },
+  {
+   "rule": "49-autres",
+   "status": "couverte",
+   "matched": 29,
+   "lost": []
+  },
+  {
+   "rule": "50-autres",
+   "status": "couverte",
+   "matched": 31,
+   "lost": []
+  },
+  {
+   "rule": "51-autres",
+   "status": "couverte",
+   "matched": 31,
+   "lost": []
+  },
+  {
+   "rule": "52-autres",
+   "status": "couverte",
+   "matched": 31,
+   "lost": []
+  },
+  {
+   "rule": "53-autres",
+   "status": "couverte",
+   "matched": 31,
+   "lost": []
+  },
+  {
+   "rule": "54-autres",
+   "status": "couverte",
+   "matched": 30,
+   "lost": []
+  },
+  {
+   "rule": "55-autres",
+   "status": "couverte",
+   "matched": 30,
+   "lost": []
+  },
+  {
+   "rule": "56-autres",
+   "status": "couverte",
+   "matched": 31,
+   "lost": []
+  },
+  {
+   "rule": "97-autres",
+   "status": "couverte",
+   "matched": 30,
+   "lost": []
+  },
+  {
+   "rule": "99-autres",
+   "status": "couverte",
+   "matched": 21,
+   "lost": []
+  },
+  {
+   "rule": "05",
+   "status": "couverte",
+   "matched": 128,
+   "lost": []
+  },
+  {
+   "rule": "06",
+   "status": "couverte",
+   "matched": 32,
+   "lost": []
+  }
+ ],
+ "secteur_cc_du": [
+  {
+   "rule": "01-lowscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-highscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-lowscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-highscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-lowscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-highscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-lowscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-highscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  }
+ ],
+ "secteur_cc_psmv": [
+  {
+   "rule": "01-lowscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "01-highscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-lowscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "02-highscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-lowscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "03-highscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-lowscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "99-highscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  }
+ ],
+ "zone_urba_du": [
+  {
+   "rule": "A-lowscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "A-highscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AUc-lowscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AUc-highscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AUs-lowscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AUs-highscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "N-lowscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "N-highscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "U-lowscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "U-highscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "A-Ah-lowscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "A-Ah-highscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "N-Nh-Nd-lowscale",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "N-Nh-Nd-highscale",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "zone_urba_psmv": [
+  {
+   "rule": "A-lowscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "A-highscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AUc-lowscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AUc-highscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AUs-lowscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AUs-highscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "N-lowscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "N-highscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "UV-lowscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "UV-highscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "U-lowscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "U-highscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "A-Ah-lowscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "A-Ah-highscale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "N-Nh-Nd-lowscale",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "N-Nh-Nd-highscale",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/agricole": [
+  {
+   "rule": "A9 - Zones agricoles protégées",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A10 - Servitude relative à la zone de protection naturelle agricole et forestière du plateau de Saclay",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/assainissement": [
+  {
+   "rule": "A2 - Servitudes de passage des conduites souterraines d’irrigation",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A3 - Servitudes de passage des engins mécaniques et de dépôt pour l’entretien des canaux d’irrigation et de certains émissaires d’assainissement",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A5 - Servitudes pour l’établissement de canalisations publiques d’eau ou d’assainissement",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A6 - Servitudes d'écoulement des eaux nuisibles attachées aux travaux d'assainissement des terres par le drainage",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/associations": [
+  {
+   "rule": "A2 - Servitudes de passage des conduites souterraines d’irrigation",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A3 - Servitudes de passage des engins mécaniques et de dépôt pour l’entretien des canaux d’irrigation et de certains émissaires d’assainissement",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A5 - Servitudes pour l’établissement de canalisations publiques d’eau ou d’assainissement",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A6 - Servitudes d'écoulement des eaux nuisibles attachées aux travaux d'assainissement des terres par le drainage",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/canalisation": [
+  {
+   "rule": "A2 - Servitudes de passage des conduites souterraines d’irrigation",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A3 - Servitudes de passage des engins mécaniques et de dépôt pour l’entretien des canaux d’irrigation et de certains émissaires d’assainissement",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A5 - Servitudes pour l’établissement de canalisations publiques d’eau ou d’assainissement",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A6 - Servitudes d'écoulement des eaux nuisibles attachées aux travaux d'assainissement des terres par le drainage",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "I3 - Servitudes applicables aux canalisations de transport de gaz naturel ou assimilé d’hydrocarbures et de produits chimiques – Zone de protection",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "I3 - Servitudes applicables aux canalisations de transport de gaz naturel ou assimilé d’hydrocarbures et de produits chimiques – Zone de passage",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  }
+ ],
+ "sup/chaleur_froid": [
+  {
+   "rule": "I9 - Servitudes relatives aux canalisations de transport et de distribution de chaleur et de froid",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/cimetieres": [
+  {
+   "rule": "INT1 - Servitudes instituées au voisinage des cimetières",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/circulation_aerienne": [
+  {
+   "rule": "T4 - Servitudes aéronautiques de balisage",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T5 - Servitudes aéronautiques de dégagement (civile)",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T5bis - Servitudes aéronautiques de dégagement (militaire)",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T6 - Servitudes grevant les terrains nécessaires aux besoins de la navigation aérienne",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T7 - Servitudes établies à l'extérieur des zones de dégagement",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/communication": [
+  {
+   "rule": "A2 - Servitudes de passage des conduites souterraines d’irrigation",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A3 - Servitudes de passage des engins mécaniques et de dépôt pour l’entretien des canaux d’irrigation et de certains émissaires d’assainissement",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A5 - Servitudes pour l’établissement de canalisations publiques d’eau ou d’assainissement",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A6 - Servitudes d'écoulement des eaux nuisibles attachées aux travaux d'assainissement des terres par le drainage",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL3 - Servitudes de halage et de marchepied – Halage",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "EL3 - Servitudes de halage et de marchepied – Marchepied",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "EL4 - Servitudes relatives au développement et à la protection des montagnes",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL5 - Servitudes de visibilité sur les voies publiques",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL6 - Servitudes grevant les terrains nécessaires aux routes nationales et aux autoroutes",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL7 - Servitudes d'alignement des voies publiques",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL8 - Servitudes de champs de vue et de visibilité pour les établissements de signalisation maritime (ESM)",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL11 - Servitudes relatives aux interdictions d'accès grevant les propriétés limitrophes des autoroutes des routes express et des déviations d'agglomérations",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T1 - Servitudes de protection du domaine public ferroviaire",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T2 - Servitude de survol au profit des téléphériques",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T3 - Servitudes en tréfonds",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T4 - Servitudes aéronautiques de balisage",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T5 - Servitudes aéronautiques de dégagement (civile)",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T5bis - Servitudes aéronautiques de dégagement (militaire)",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T6 - Servitudes grevant les terrains nécessaires aux besoins de la navigation aérienne",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T7 - Servitudes établies à l'extérieur des zones de dégagement",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T9 - Servitudes relatives au transport par câble en milieu urbain",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/conchylicoles": [
+  {
+   "rule": "AS2 - Etablissements de conchyliculture et d’aquaculture et gisements coquilliers",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/conservation_du_patrimoine": [
+  {
+   "rule": "A1 - Servitudes de protection des bois et des forêts relevant du régime forestier à Mayotte",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A4 - Servitudes de passage dans le lit ou sur les berges des cours d’eau",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A7 - Servitudes relatives aux forêts dites de protection",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A8 - Servitudes résultant de la mise en défens des terrains et pâturages en montagne et relatives à la protection des dunes du Pas-de-Calais",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A9 - Zones agricoles protégées",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A10 - Servitude relative à la zone de protection naturelle agricole et forestière du plateau de Saclay",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "AC1 - Servitudes relatives aux monuments historiques – Périmètre des abords",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AC1 - Servitudes relatives aux monuments historiques – Monument historique",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AC2 - Servitudes relatives aux sites inscrits et classés – Inscrit",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AC2 - Servitudes relatives aux sites inscrits et classés – Classé",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AC3 - Réserves naturelles et périmètres de protection autour des réserves naturelles",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "ac4",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "AC4bis - Sites patrimoniaux remarquables (SPR) et plans de valorisation de l’architecture et du patrimoine (PVAP)",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "AS1 - Servitudes résultant de l’instauration de périmètres de protection autour des captages d’eaux destinées à l’alimentation en eau potable et des sources minérales naturelles – Périmètre de protection immédiate",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AS1 - Servitudes résultant de l’instauration de périmètres de protection autour des captages d’eaux destinées à l’alimentation en eau potable et des sources minérales naturelles – Périmètre de protection rapprochée",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AS1 - Servitudes résultant de l’instauration de périmètres de protection autour des captages d’eaux destinées à l’alimentation en eau potable et des sources minérales naturelles – Périmètre de protection éloignée",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AS1 - Servitudes résultant de l’instauration de périmètres de protection autour des captages d’eaux destinées à l’alimentation en eau potable et des sources minérales naturelles – Périmètre de protection eau minérale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "EL9 - Servitudes de passage des piétons sur le littoral",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL10 - Cœur de parc national",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "JS1 - Servitudes de protection des équipements sportifs",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/cours_d_eau": [
+  {
+   "rule": "EL3 - Servitudes de halage et de marchepied – Halage",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "EL3 - Servitudes de halage et de marchepied – Marchepied",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  }
+ ],
+ "sup/defense_nationale": [
+  {
+   "rule": "AR1 - Servitudes de champs de vue concernant les postes électro sémaphoriques de la marine nationale et les postes militaires de défense des côtes et de sécurité de la navigation",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "AR2 - Servitudes de champs de vue concernant les postes électro sémaphoriques de la marine nationale et les postes militaires de défense des côtes et de sécurité de la navigation",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "AR3 - Servitudes autour des magasins et des établissements servant à la conservation ou a la fabrication des poudres munitions artifices ou explosifs – Zone de prohibition 2",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AR3 - Servitudes autour des magasins et des établissements servant à la conservation ou a la fabrication des poudres munitions artifices ou explosifs – Zone de prohibition 1",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AR3 - Servitudes autour des magasins et des établissements servant à la conservation ou a la fabrication des poudres munitions artifices ou explosifs – Zone d'isolement",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AR4 - Servitudes concernant l'établissement de terrains d'atterrissage destinés en partie ou en totalité à l'armée de l'air",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "AR5 - Servitudes autour des installations de défense autres que celles concernées par les SUP AR1 à AR4 et AR6",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "AR6 - Servitudes aux abords des champs de tirs",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/eaux": [
+  {
+   "rule": "A4 - Servitudes de passage dans le lit ou sur les berges des cours d’eau",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "AS1 - Servitudes résultant de l’instauration de périmètres de protection autour des captages d’eaux destinées à l’alimentation en eau potable et des sources minérales naturelles – Périmètre de protection immédiate",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AS1 - Servitudes résultant de l’instauration de périmètres de protection autour des captages d’eaux destinées à l’alimentation en eau potable et des sources minérales naturelles – Périmètre de protection rapprochée",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AS1 - Servitudes résultant de l’instauration de périmètres de protection autour des captages d’eaux destinées à l’alimentation en eau potable et des sources minérales naturelles – Périmètre de protection éloignée",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AS1 - Servitudes résultant de l’instauration de périmètres de protection autour des captages d’eaux destinées à l’alimentation en eau potable et des sources minérales naturelles – Périmètre de protection eau minérale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  }
+ ],
+ "sup/electricite": [
+  {
+   "rule": "I4 - Servitudes relatives aux ouvrages de transport et de distribution d’électricité – Aérien",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "I4 - Servitudes relatives aux ouvrages de transport et de distribution d’électricité – Souterrain",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  }
+ ],
+ "sup/energie": [
+  {
+   "rule": "I2 - Servitudes relatives aux installations hydrauliques concédées",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "I4 - Servitudes relatives aux ouvrages de transport et de distribution d’électricité – Aérien",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "I4 - Servitudes relatives aux ouvrages de transport et de distribution d’électricité – Souterrain",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "I5 - Servitudes relatives à l’établissement des canalisations de distribution de gaz",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "I9 - Servitudes relatives aux canalisations de transport et de distribution de chaleur et de froid",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/energie_hydraulique": [
+  {
+   "rule": "I2 - Servitudes relatives aux installations hydrauliques concédées",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/forets": [
+  {
+   "rule": "A1 - Servitudes de protection des bois et des forêts relevant du régime forestier à Mayotte",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A7 - Servitudes relatives aux forêts dites de protection",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A8 - Servitudes résultant de la mise en défens des terrains et pâturages en montagne et relatives à la protection des dunes du Pas-de-Calais",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/gaz": [
+  {
+   "rule": "I5 - Servitudes relatives à l’établissement des canalisations de distribution de gaz",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/gaz_hydrocarbures_produits_chimiques": [
+  {
+   "rule": "I3 - Servitudes applicables aux canalisations de transport de gaz naturel ou assimilé d’hydrocarbures et de produits chimiques – Zone de protection",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "I3 - Servitudes applicables aux canalisations de transport de gaz naturel ou assimilé d’hydrocarbures et de produits chimiques – Zone de passage",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  }
+ ],
+ "sup/littoral": [
+  {
+   "rule": "EL9 - Servitudes de passage des piétons sur le littoral",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/mines_carrieres": [
+  {
+   "rule": "I6 - Servitudes relatives à l’exploitation des mines et carrières",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/monument_historique": [
+  {
+   "rule": "AC1 - Servitudes relatives aux monuments historiques – Périmètre des abords",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AC1 - Servitudes relatives aux monuments historiques – Monument historique",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  }
+ ],
+ "sup/monument_naturel_site": [
+  {
+   "rule": "AC2 - Servitudes relatives aux sites inscrits et classés – Inscrit",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AC2 - Servitudes relatives aux sites inscrits et classés – Classé",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  }
+ ],
+ "sup/navigation_maritime": [
+  {
+   "rule": "EL8 - Servitudes de champs de vue et de visibilité pour les établissements de signalisation maritime (ESM)",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/patrimoine_architectural": [
+  {
+   "rule": "ac4",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "AC4bis - Sites patrimoniaux remarquables (SPR) et plans de valorisation de l’architecture et du patrimoine (PVAP)",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/patrimoine_culturel": [
+  {
+   "rule": "AC1 - Servitudes relatives aux monuments historiques – Périmètre des abords",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AC1 - Servitudes relatives aux monuments historiques – Monument historique",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AC2 - Servitudes relatives aux sites inscrits et classés – Inscrit",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AC2 - Servitudes relatives aux sites inscrits et classés – Classé",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "ac4",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "AC4bis - Sites patrimoniaux remarquables (SPR) et plans de valorisation de l’architecture et du patrimoine (PVAP)",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/patrimoine_naturel": [
+  {
+   "rule": "A1 - Servitudes de protection des bois et des forêts relevant du régime forestier à Mayotte",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A4 - Servitudes de passage dans le lit ou sur les berges des cours d’eau",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A7 - Servitudes relatives aux forêts dites de protection",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A8 - Servitudes résultant de la mise en défens des terrains et pâturages en montagne et relatives à la protection des dunes du Pas-de-Calais",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A9 - Zones agricoles protégées",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A10 - Servitude relative à la zone de protection naturelle agricole et forestière du plateau de Saclay",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "AC3 - Réserves naturelles et périmètres de protection autour des réserves naturelles",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "AS1 - Servitudes résultant de l’instauration de périmètres de protection autour des captages d’eaux destinées à l’alimentation en eau potable et des sources minérales naturelles – Périmètre de protection immédiate",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AS1 - Servitudes résultant de l’instauration de périmètres de protection autour des captages d’eaux destinées à l’alimentation en eau potable et des sources minérales naturelles – Périmètre de protection rapprochée",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AS1 - Servitudes résultant de l’instauration de périmètres de protection autour des captages d’eaux destinées à l’alimentation en eau potable et des sources minérales naturelles – Périmètre de protection éloignée",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AS1 - Servitudes résultant de l’instauration de périmètres de protection autour des captages d’eaux destinées à l’alimentation en eau potable et des sources minérales naturelles – Périmètre de protection eau minérale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "EL9 - Servitudes de passage des piétons sur le littoral",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL10 - Cœur de parc national",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/patrimoine_sportif": [
+  {
+   "rule": "JS1 - Servitudes de protection des équipements sportifs",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/remontee_piste_ski": [
+  {
+   "rule": "EL4 - Servitudes relatives au développement et à la protection des montagnes",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T2 - Servitude de survol au profit des téléphériques",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/reseau_routier": [
+  {
+   "rule": "EL5 - Servitudes de visibilité sur les voies publiques",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL6 - Servitudes grevant les terrains nécessaires aux routes nationales et aux autoroutes",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL7 - Servitudes d'alignement des voies publiques",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL11 - Servitudes relatives aux interdictions d'accès grevant les propriétés limitrophes des autoroutes des routes express et des déviations d'agglomérations",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/reserve_parc": [
+  {
+   "rule": "AC3 - Réserves naturelles et périmètres de protection autour des réserves naturelles",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL10 - Cœur de parc national",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/ressources_equipement": [
+  {
+   "rule": "A2 - Servitudes de passage des conduites souterraines d’irrigation",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A3 - Servitudes de passage des engins mécaniques et de dépôt pour l’entretien des canaux d’irrigation et de certains émissaires d’assainissement",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A5 - Servitudes pour l’établissement de canalisations publiques d’eau ou d’assainissement",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A6 - Servitudes d'écoulement des eaux nuisibles attachées aux travaux d'assainissement des terres par le drainage",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL3 - Servitudes de halage et de marchepied – Halage",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "EL3 - Servitudes de halage et de marchepied – Marchepied",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "EL4 - Servitudes relatives au développement et à la protection des montagnes",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL5 - Servitudes de visibilité sur les voies publiques",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL6 - Servitudes grevant les terrains nécessaires aux routes nationales et aux autoroutes",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL7 - Servitudes d'alignement des voies publiques",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL8 - Servitudes de champs de vue et de visibilité pour les établissements de signalisation maritime (ESM)",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL11 - Servitudes relatives aux interdictions d'accès grevant les propriétés limitrophes des autoroutes des routes express et des déviations d'agglomérations",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "I2 - Servitudes relatives aux installations hydrauliques concédées",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "I3 - Servitudes applicables aux canalisations de transport de gaz naturel ou assimilé d’hydrocarbures et de produits chimiques – Zone de protection",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "I3 - Servitudes applicables aux canalisations de transport de gaz naturel ou assimilé d’hydrocarbures et de produits chimiques – Zone de passage",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "I4 - Servitudes relatives aux ouvrages de transport et de distribution d’électricité – Aérien",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "I4 - Servitudes relatives aux ouvrages de transport et de distribution d’électricité – Souterrain",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "I5 - Servitudes relatives à l’établissement des canalisations de distribution de gaz",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "I6 - Servitudes relatives à l’exploitation des mines et carrières",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "I9 - Servitudes relatives aux canalisations de transport et de distribution de chaleur et de froid",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PT1 - Servitudes de protection des centres radioélectriques d’émission et de réception contre les obstacles ou les perturbations électromagnétiques – Zone de protection",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "PT1 - Servitudes de protection des centres radioélectriques d’émission et de réception contre les obstacles ou les perturbations électromagnétiques – Zone de garde",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "PT2 - Servitudes de protection des centres radioélectriques d’émission et de réception contre les obstacles ou les perturbations électromagnétiques – Zone primaire de dégagement",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "PT2 - Servitudes de protection des centres radioélectriques d’émission et de réception contre les obstacles ou les perturbations électromagnétiques – Zone secondaire de dégagement",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "PT2 - Servitudes de protection des centres radioélectriques d’émission et de réception contre les obstacles ou les perturbations électromagnétiques – Zone spéciale de dégagement",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "PT2 - Servitudes de protection des centres radioélectriques d’émission et de réception contre les obstacles ou les perturbations électromagnétiques – Secteur de dégagement",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "PT3 - Servitudes attachées aux réseaux de télécommunications",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T1 - Servitudes de protection du domaine public ferroviaire",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T2 - Servitude de survol au profit des téléphériques",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T3 - Servitudes en tréfonds",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T4 - Servitudes aéronautiques de balisage",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T5 - Servitudes aéronautiques de dégagement (civile)",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T5bis - Servitudes aéronautiques de dégagement (militaire)",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T6 - Servitudes grevant les terrains nécessaires aux besoins de la navigation aérienne",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T7 - Servitudes établies à l'extérieur des zones de dégagement",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T9 - Servitudes relatives au transport par câble en milieu urbain",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/salubrite_publique": [
+  {
+   "rule": "AS2 - Etablissements de conchyliculture et d’aquaculture et gisements coquilliers",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "INT1 - Servitudes instituées au voisinage des cimetières",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/salubrite_securite_publique": [
+  {
+   "rule": "AS2 - Etablissements de conchyliculture et d’aquaculture et gisements coquilliers",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL2bis - Servitudes concernant la Loire et ses affluents",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "I1 - Servitudes relatives à la maîtrise de l’urbanisation autour des canalisations de transport de gaz naturel ou assimilé d’hydrocarbures et de produits chimiques et de certaines canalisations de distribution de gaz",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "I7 - Servitudes relatives à la protection des stockages souterrains de gaz naturel d’hydrocarbures liquides liquéfiés ou gazeux ou de produits chimiques à destination industrielle",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "I10 - Servitudes relatives à la sécurité et la prévention des risques miniers",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "INT1 - Servitudes instituées au voisinage des cimetières",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM1 - Plans de prévention des risques naturels prévisibles (PPRNP) et plans de prévention de risques miniers (PPRM)",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM1bis - Servitudes d'inondation pour la rétention des crues du Rhin",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM2 - Servitudes autour des installations classées pour la protection de l’environnement et sur des sites pollués de stockage de déchets ou d’anciennes carrières",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM3 - Plans de prévention des risques technologiques (PPRT)",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM4 - Servitudes relatives aux zones de rétention temporaire des eaux de crues ou de ruissellement de mobilité d'un cours d'eau et aux zones humides dites stratégiques pour la gestion de l’eau",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM5 - Servitudes relatives aux ouvrages hydrauliques présentant un danger pour la sécurité publique",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM6 - Servitudes relatives aux installations nucléaires de base",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM7 - Servitudes relatives aux ouvrages ou infrastructures permettant de prévenir les inondations ou les submersions",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM8 - Servitudes relatives à la création la continuitéla pérennité et l’entretien des équipements de défense des forêts contre les incendies",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/securite_publique": [
+  {
+   "rule": "EL2bis - Servitudes concernant la Loire et ses affluents",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "I1 - Servitudes relatives à la maîtrise de l’urbanisation autour des canalisations de transport de gaz naturel ou assimilé d’hydrocarbures et de produits chimiques et de certaines canalisations de distribution de gaz",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "I7 - Servitudes relatives à la protection des stockages souterrains de gaz naturel d’hydrocarbures liquides liquéfiés ou gazeux ou de produits chimiques à destination industrielle",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "I10 - Servitudes relatives à la sécurité et la prévention des risques miniers",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM1 - Plans de prévention des risques naturels prévisibles (PPRNP) et plans de prévention de risques miniers (PPRM)",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM1bis - Servitudes d'inondation pour la rétention des crues du Rhin",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM2 - Servitudes autour des installations classées pour la protection de l’environnement et sur des sites pollués de stockage de déchets ou d’anciennes carrières",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM3 - Plans de prévention des risques technologiques (PPRT)",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM4 - Servitudes relatives aux zones de rétention temporaire des eaux de crues ou de ruissellement de mobilité d'un cours d'eau et aux zones humides dites stratégiques pour la gestion de l’eau",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM5 - Servitudes relatives aux ouvrages hydrauliques présentant un danger pour la sécurité publique",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM6 - Servitudes relatives aux installations nucléaires de base",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM7 - Servitudes relatives aux ouvrages ou infrastructures permettant de prévenir les inondations ou les submersions",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM8 - Servitudes relatives à la création la continuitéla pérennité et l’entretien des équipements de défense des forêts contre les incendies",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/sup": [
+  {
+   "rule": "A1 - Servitudes de protection des bois et des forêts relevant du régime forestier à Mayotte",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A2 - Servitudes de passage des conduites souterraines d’irrigation",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A3 - Servitudes de passage des engins mécaniques et de dépôt pour l’entretien des canaux d’irrigation et de certains émissaires d’assainissement",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A4 - Servitudes de passage dans le lit ou sur les berges des cours d’eau",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A5 - Servitudes pour l’établissement de canalisations publiques d’eau ou d’assainissement",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A6 - Servitudes d'écoulement des eaux nuisibles attachées aux travaux d'assainissement des terres par le drainage",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A7 - Servitudes relatives aux forêts dites de protection",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A8 - Servitudes résultant de la mise en défens des terrains et pâturages en montagne et relatives à la protection des dunes du Pas-de-Calais",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A9 - Zones agricoles protégées",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "A10 - Servitude relative à la zone de protection naturelle agricole et forestière du plateau de Saclay",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "AC1 - Servitudes relatives aux monuments historiques – Périmètre des abords",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AC1 - Servitudes relatives aux monuments historiques – Monument historique",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AC2 - Servitudes relatives aux sites inscrits et classés – Inscrit",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AC2 - Servitudes relatives aux sites inscrits et classés – Classé",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AC3 - Réserves naturelles et périmètres de protection autour des réserves naturelles",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "ac4",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "AC4bis - Sites patrimoniaux remarquables (SPR) et plans de valorisation de l’architecture et du patrimoine (PVAP)",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "AR1 - Servitudes de champs de vue concernant les postes électro sémaphoriques de la marine nationale et les postes militaires de défense des côtes et de sécurité de la navigation",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "AR2 - Servitudes de champs de vue concernant les postes électro sémaphoriques de la marine nationale et les postes militaires de défense des côtes et de sécurité de la navigation",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "AR3 - Servitudes autour des magasins et des établissements servant à la conservation ou a la fabrication des poudres munitions artifices ou explosifs – Zone de prohibition 2",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AR3 - Servitudes autour des magasins et des établissements servant à la conservation ou a la fabrication des poudres munitions artifices ou explosifs – Zone de prohibition 1",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AR3 - Servitudes autour des magasins et des établissements servant à la conservation ou a la fabrication des poudres munitions artifices ou explosifs – Zone d'isolement",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AR4 - Servitudes concernant l'établissement de terrains d'atterrissage destinés en partie ou en totalité à l'armée de l'air",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "AR5 - Servitudes autour des installations de défense autres que celles concernées par les SUP AR1 à AR4 et AR6",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "AR6 - Servitudes aux abords des champs de tirs",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "AS1 - Servitudes résultant de l’instauration de périmètres de protection autour des captages d’eaux destinées à l’alimentation en eau potable et des sources minérales naturelles – Périmètre de protection immédiate",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AS1 - Servitudes résultant de l’instauration de périmètres de protection autour des captages d’eaux destinées à l’alimentation en eau potable et des sources minérales naturelles – Périmètre de protection rapprochée",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AS1 - Servitudes résultant de l’instauration de périmètres de protection autour des captages d’eaux destinées à l’alimentation en eau potable et des sources minérales naturelles – Périmètre de protection éloignée",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AS1 - Servitudes résultant de l’instauration de périmètres de protection autour des captages d’eaux destinées à l’alimentation en eau potable et des sources minérales naturelles – Périmètre de protection eau minérale",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "AS2 - Etablissements de conchyliculture et d’aquaculture et gisements coquilliers",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL2bis - Servitudes concernant la Loire et ses affluents",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL3 - Servitudes de halage et de marchepied – Halage",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "EL3 - Servitudes de halage et de marchepied – Marchepied",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "EL4 - Servitudes relatives au développement et à la protection des montagnes",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL5 - Servitudes de visibilité sur les voies publiques",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL6 - Servitudes grevant les terrains nécessaires aux routes nationales et aux autoroutes",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL7 - Servitudes d'alignement des voies publiques",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL8 - Servitudes de champs de vue et de visibilité pour les établissements de signalisation maritime (ESM)",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL9 - Servitudes de passage des piétons sur le littoral",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL10 - Cœur de parc national",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "EL11 - Servitudes relatives aux interdictions d'accès grevant les propriétés limitrophes des autoroutes des routes express et des déviations d'agglomérations",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "I1 - Servitudes relatives à la maîtrise de l’urbanisation autour des canalisations de transport de gaz naturel ou assimilé d’hydrocarbures et de produits chimiques et de certaines canalisations de distribution de gaz",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "I2 - Servitudes relatives aux installations hydrauliques concédées",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "I3 - Servitudes applicables aux canalisations de transport de gaz naturel ou assimilé d’hydrocarbures et de produits chimiques – Zone de protection",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "I3 - Servitudes applicables aux canalisations de transport de gaz naturel ou assimilé d’hydrocarbures et de produits chimiques – Zone de passage",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "I4 - Servitudes relatives aux ouvrages de transport et de distribution d’électricité – Aérien",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "I4 - Servitudes relatives aux ouvrages de transport et de distribution d’électricité – Souterrain",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "I5 - Servitudes relatives à l’établissement des canalisations de distribution de gaz",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "I6 - Servitudes relatives à l’exploitation des mines et carrières",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "I7 - Servitudes relatives à la protection des stockages souterrains de gaz naturel d’hydrocarbures liquides liquéfiés ou gazeux ou de produits chimiques à destination industrielle",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "I9 - Servitudes relatives aux canalisations de transport et de distribution de chaleur et de froid",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "I10 - Servitudes relatives à la sécurité et la prévention des risques miniers",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "INT1 - Servitudes instituées au voisinage des cimetières",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "JS1 - Servitudes de protection des équipements sportifs",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM1 - Plans de prévention des risques naturels prévisibles (PPRNP) et plans de prévention de risques miniers (PPRM)",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM1bis - Servitudes d'inondation pour la rétention des crues du Rhin",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM2 - Servitudes autour des installations classées pour la protection de l’environnement et sur des sites pollués de stockage de déchets ou d’anciennes carrières",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM3 - Plans de prévention des risques technologiques (PPRT)",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM4 - Servitudes relatives aux zones de rétention temporaire des eaux de crues ou de ruissellement de mobilité d'un cours d'eau et aux zones humides dites stratégiques pour la gestion de l’eau",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM5 - Servitudes relatives aux ouvrages hydrauliques présentant un danger pour la sécurité publique",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM6 - Servitudes relatives aux installations nucléaires de base",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM7 - Servitudes relatives aux ouvrages ou infrastructures permettant de prévenir les inondations ou les submersions",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PM8 - Servitudes relatives à la création la continuitéla pérennité et l’entretien des équipements de défense des forêts contre les incendies",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "PT1 - Servitudes de protection des centres radioélectriques d’émission et de réception contre les obstacles ou les perturbations électromagnétiques – Zone de protection",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "PT1 - Servitudes de protection des centres radioélectriques d’émission et de réception contre les obstacles ou les perturbations électromagnétiques – Zone de garde",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "PT2 - Servitudes de protection des centres radioélectriques d’émission et de réception contre les obstacles ou les perturbations électromagnétiques – Zone primaire de dégagement",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "PT2 - Servitudes de protection des centres radioélectriques d’émission et de réception contre les obstacles ou les perturbations électromagnétiques – Zone secondaire de dégagement",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "PT2 - Servitudes de protection des centres radioélectriques d’émission et de réception contre les obstacles ou les perturbations électromagnétiques – Zone spéciale de dégagement",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "PT2 - Servitudes de protection des centres radioélectriques d’émission et de réception contre les obstacles ou les perturbations électromagnétiques – Secteur de dégagement",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "PT3 - Servitudes attachées aux réseaux de télécommunications",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T1 - Servitudes de protection du domaine public ferroviaire",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T2 - Servitude de survol au profit des téléphériques",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T3 - Servitudes en tréfonds",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T4 - Servitudes aéronautiques de balisage",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T5 - Servitudes aéronautiques de dégagement (civile)",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T5bis - Servitudes aéronautiques de dégagement (militaire)",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T6 - Servitudes grevant les terrains nécessaires aux besoins de la navigation aérienne",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T7 - Servitudes établies à l'extérieur des zones de dégagement",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T9 - Servitudes relatives au transport par câble en milieu urbain",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/telecommunication": [
+  {
+   "rule": "PT1 - Servitudes de protection des centres radioélectriques d’émission et de réception contre les obstacles ou les perturbations électromagnétiques – Zone de protection",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "PT1 - Servitudes de protection des centres radioélectriques d’émission et de réception contre les obstacles ou les perturbations électromagnétiques – Zone de garde",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "PT2 - Servitudes de protection des centres radioélectriques d’émission et de réception contre les obstacles ou les perturbations électromagnétiques – Zone primaire de dégagement",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "PT2 - Servitudes de protection des centres radioélectriques d’émission et de réception contre les obstacles ou les perturbations électromagnétiques – Zone secondaire de dégagement",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "PT2 - Servitudes de protection des centres radioélectriques d’émission et de réception contre les obstacles ou les perturbations électromagnétiques – Zone spéciale de dégagement",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "PT2 - Servitudes de protection des centres radioélectriques d’émission et de réception contre les obstacles ou les perturbations électromagnétiques – Secteur de dégagement",
+   "status": "couverte",
+   "matched": 1,
+   "lost": []
+  },
+  {
+   "rule": "PT3 - Servitudes attachées aux réseaux de télécommunications",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/transport_cable": [
+  {
+   "rule": "T9 - Servitudes relatives au transport par câble en milieu urbain",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ],
+ "sup/transport_ferroviaire": [
+  {
+   "rule": "T1 - Servitudes de protection du domaine public ferroviaire",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  },
+  {
+   "rule": "T3 - Servitudes en tréfonds",
+   "status": "couverte",
+   "matched": 2,
+   "lost": []
+  }
+ ]
+}

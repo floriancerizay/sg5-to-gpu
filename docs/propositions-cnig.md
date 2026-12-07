@@ -3,7 +3,7 @@
 Actuellement, le dépôt ne suffit pas tout à fait, il faut aussi :
 - choisir le champ et le placement des étiquettes : le XML ne donne que leur apparence (formats de texte)
 - deviner le symbole de 5 codes PSMV absents du style XML
-- tenir une table des règles d’assiette SUP (`ref/sup_assiettes.csv` : quel code pour quel `typeass`)
+- tenir une table des règles d’assiette SUP (`source/gpu/sup.json` : quel code pour quel `typeass`)
 
 Les propositions ci-dessous visent à ce que **le dépôt suffise, sans source complémentaire ni déduction**. 
 
@@ -58,3 +58,29 @@ Proposition : déposer dans `__Ressources/polices/`, hors archive, chaque police
 - pictogrammes SVG référencés par leur fichier plutôt qu’embarqués.
 
 **6. Une image par code** à côté du catalogue PDF, générée depuis le XML, avec une table « code → fiche » : le contrôle n’aurait plus à découper le PDF.
+
+## Écarts avec le validateur GPU et la nomenclature
+
+Comparaison avec `IGNF/validator-config-gpu` (listes de codes PLU 2024 et PSMV 2022, configs SUP 2013 / 2016) et avec le tableau de nomenclature des SUP (mise à jour du 21/03/2025). Planche : colonne « validateur ».
+
+**7. Symboles du dépôt absents du validateur** (à confirmer des deux côtés : symbole à retirer, ou code à ajouter au validateur).
+
+| Domaine | Géométrie | Codes |
+|---|---|---|
+| PLU | surf. | `18-17`, `25-01`, `25-02` |
+| PLU | lin. | `25-01`, `25-02`, `37-00`, `37-01`, `37-02` |
+| PLU | pct. | `25-01`, `25-02` |
+| PLU | info. surf. | `44-01`, `44-02`, `45-00` |
+| PSMV | surf. | `01-03`, `03-01`, `03-50`, `04-00`, `05-00`, `05-06`, `07-51`, `15-50`, `15-51`, `16-05`, `18-03`, `18-04`, `18-06`, `18-07`, `25-01`, `25-02`, `29-02`, `32-00`, `33-00`, `39-50` à `39-52`, `45-00`, `46-00`, `97-01`, `99-04`, `99-09`, `99-10` |
+| PSMV | lin. / pct. | `05-00` à `05-06`, `01-03`, `25-01`, `25-02`, `99-04`, `99-09`, `99-10`, et `33-00`, `37-0x` (lin.), `03-01`, `16-05` (pct.) |
+| PSMV | info. surf. | `01-00` (le validateur a `01-01`) ; `44-01`, `44-02`, `45-00` |
+| PSMV | info. pct. | `70-00` |
+
+**8. Valeurs du validateur sans symbole dans le dépôt.**
+- PSMV 2022 : `30-00` à `30-04` (lin. et pct.), `07-69` (lin.) ; info. `01-01` (voir ci-dessus, probablement `01-00`).
+- Zones : le validateur PSMV attend `U`, le dépôt a `UV`. `Ah`, `Nh`, `Nd` sont dans les configs PLU 2013 / 2014 et PSMV 2014, sans symbole CNIG.
+
+**9. Codes absents du validateur côté SUP.** `PM9` n'a pas de config (grille : « attente », symbole présent dans le XML) ; `EL12` est encore dans le validateur alors qu'il est supprimé. Valeurs de `TYPEASS` de la config 2016 différentes de la grille : AC2 (« Enceinte du site » contre « Classé » / « Inscrit »), AS1, I3 (« Zone de protection »), I4 (« Zone de protection » contre « Aérien » / « Souterrain »), PT2 (« Secteur de dégagement »), AR3 (« Zone de prohibition 2 »).
+
+**10. Arborescence et nomenclature SUP.** Dans le tableau de nomenclature, AC1, AC4 et AC4bis sont regroupés sous « a) Monuments historiques et sites patrimoniaux remarquables » : l'arborescence GPU les sépare en trois nœuds. `PM9` y figure (base légale L.567-4 à 6) ; `T5bis` n'y figure pas encore (ajout récent). Codes supprimés à retirer partout (grille, validateur, listes de catégories) : T8, EL1, EL12, I1bis, I8, PT4.
+

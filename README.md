@@ -4,7 +4,7 @@ Styles GeoServer (SLD) du Géoportail de l’Urbanisme (GPU) pour les symboles C
 
 **→ [Planche de contrôle](https://floriancerizay.github.io/sg5-to-gpu/)**
 
-La planche confronte chaque symbole produit au catalogue PDF du CNIG, au rendu QGIS des styles CNIG et aux styles actuels du GPU, et liste les **problèmes du symbole d’origine** à remonter au CNIG. La conversion des symboles QGIS en SLD est faite ici (`bin/qgis2sld.py`), sans retouche au cas par cas ni outil externe.
+La planche confronte chaque symbole produit au catalogue PDF du CNIG, au rendu QGIS des styles CNIG, et liste les **problèmes du symbole d’origine** à remonter au CNIG. La conversion des symboles QGIS en SLD est faite ici (`bin/qgis2sld.py`), sans retouche au cas par cas ni outil externe.
 
 ## Processus
 
@@ -13,9 +13,9 @@ flowchart LR
   G[grilles CNIG] --> I[[cnig_index.py]] --> IDX[(index des codes)]
   IDX --> C[[convert_symbols.py]]
   X[style XML CNIG] --> C
-  T[ref/sup_assiettes.csv] -. règles SUP .-> C
+  T[source/gpu/sup.json] -. règles SUP .-> C
   C --> B[[build_slds.py]]
-  P[gpu-entrepot] --> B
+  P[source/gpu : règles hors CNIG,<br>arborescence SUP, polices] --> B
   B --> OUT[(SLDS)]
 
   classDef script fill:#2563eb,stroke:#1e3a8a,color:#fff,font-weight:bold
@@ -29,9 +29,9 @@ Détail de la construction des styles : [docs/chaine.md](docs/chaine.md). Constr
 ## Installer
 
 ```bash
-git submodule update --init                        # dépôt CNIG → cnig/ (ou git clone --recursive)
+git submodule update --init                        # dépôts CNIG → cnig/ et IGNF/validator-config-gpu → validator-config-gpu/ (ou git clone --recursive)
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
-cp .env.example .env                               # puis adapter GPU_DIR, GEOSERVER_URL…
+cp .env.example .env                               # puis adapter GEOSERVER_URL…
 ```
 
 Prérequis système :
@@ -58,10 +58,13 @@ Prérequis système :
 
 ## Livrables
 
-Outre la planche, la chaîne produit dans `data/` (non versionné) :
+Outre la planche, la chaîne produit des livrables dans `result/` et des fichiers de travail dans `work/` (aucun versionné) :
 
 | Chemin | Contenu |
 |--------|---------|
-| `data/slds/` | SLD par couche GPU, organisés comme `STYLES/SLDS` de gpu-entrepot : `classiques/` (filtres par attributs métier) et `symboles/` (filtre `symbole = <code>`), avec `img/` et `fonts/` **à déployer avec eux** ; écarts aux styles de production dans `DIFFERENCES.md` |
-| `data/symbols/script/` | un SLD par code CNIG |
-| `data/symbols/issues.json`, `scores.json` | problèmes du symbole d’origine, écart au rendu QGIS par code |
+| `result/slds/` | SLD par couche GPU, organisés comme `STYLES/SLDS` de la production : `classiques/` (filtres par attributs métier) et `symboles/` (filtre `symbole = <code>`), (images à déployer avec eux : `work/svg/` ; polices : `source/fonts/`) ; écarts aux styles de production dans `DIFFERENCES.md` |
+| `result/sql/symbole.sql` | mise à jour du champ `symbole` des données depuis leurs attributs (`bin/build_symbole_sql.py`) |
+| `result/legend/` | légendes au format gpu-site : `imgs/<couche>/…png` et `config_legend.json` (`bin/build_legends.py`) |
+| `work/svg/` | pictogrammes et tuiles référencés par les SLD, à déployer avec eux |
+| `work/symbols/script/` | un SLD par code CNIG |
+| `work/symbols/issues.json`, `scores.json` | problèmes du symbole d’origine, écart au rendu QGIS par code |

@@ -170,7 +170,7 @@ def _paint(mark):
 
 @functools.cache
 def font_file(family):
-    """Fichier de police d'une famille : data/fonts (polices des symboles), sinon fontconfig si la famille
+    """Fichier de police d'une famille : source/fonts (polices des symboles), sinon fontconfig si la famille
     trouvée est bien celle demandée (pas de police de substitution) ; None à défaut."""
     for f in sorted(FONTS_DIR.glob("*")):
         try:

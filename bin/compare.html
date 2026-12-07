@@ -45,7 +45,6 @@ th { position: sticky; top: var(--bar); z-index: 2; background: var(--soft); fon
 th small { display: block; font-weight: normal; color: var(--muted); }
 tbody tr:not(.sec):hover { background: #fafbfc; }
 td.render, th.render { width: calc(var(--tile) + 16px); }
-td.prod, th.prod { border-left: 2px solid var(--line); }
 .t, .na, .plate { width: var(--tile); height: var(--tile); border-radius: 6px; }
 .t { position: relative; background-repeat: no-repeat; border: 1px solid var(--line); }
 /* vignette script : le style charge des images SVG (détail en infobulle) */
@@ -57,6 +56,11 @@ td.prod, th.prod { border-left: 2px solid var(--line); }
 
 /* colonnes de texte */
 td.codes { width: 200px; max-width: 220px; }
+td.flt { width: 190px; font: 11px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--muted); overflow-wrap: anywhere; }
+td.flt .none { font-style: italic; }
+td.val { width: 120px; font: 11px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--ok); }
+td.val .no { color: var(--warn); font-weight: 600; }
+td.val .na { color: var(--muted); }
 td.codes code { overflow-wrap: anywhere; }
 td.codes div { line-height: 1.7; }
 .geom { display: inline-block; min-width: 34px; font-size: 11px; color: var(--muted); }
@@ -109,6 +113,13 @@ tr.sec h2 { display: inline; font-size: 17px; margin: 0 14px 0 0; }
   tr.sec { break-after: avoid; }
   tbody + tbody tr.sec { break-before: page; }
 }
+details.prod { margin: 12px 0; font-size: 13px; }
+details.prod summary { cursor: pointer; font-weight: 600; }
+details.prod table { width: auto; margin: 8px 0; border-collapse: collapse; }
+details.prod th, details.prod td { padding: 2px 10px; border-bottom: 1px solid var(--line, #ddd); text-align: left; }
+details.prod td.n { text-align: right; }
+details.prod .lost { color: var(--warn); }
+@media print { details.prod { display: none; } }
 </style></head><body>
 <header>
   <div class="top">
@@ -123,14 +134,16 @@ tr.sec h2 { display: inline; font-size: 17px; margin: 0 14px 0 0; }
   <nav>${nav}</nav>
 </div>
 <main>
+${coverage}
 <table>
 <thead><tr>
-  <th>code</th><th>libellé</th>
-  <th class="render" title="Vignette du catalogue PDF CNIG">attendu<small>catalogue CNIG</small></th>
-  <th class="render" title="Style XML CNIG d'origine rendu par QGIS">QGIS<small>style XML CNIG</small></th>
-  <th class="render" title="SLD produit par sg5-to-gpu depuis le style XML CNIG, rendu par GeoServer">script<small>SLD produit du XML</small></th>
-  <th>problèmes du symbole d'origine</th>
-  <th class="render prod" title="Styles actuels du GPU, rendus par GeoServer">prod<small>styles actuels</small></th>
+  <th>symboles</th><th>libellé</th>
+  <th title="Filtre des SLD classiques qui sélectionne le symbole">code<small>filtre SLD</small></th>
+  <th title="Configurations de validator-config-gpu où le code est admis">validateur<small>validator-config-gpu</small></th>
+  <th class="render" title="Vignette du catalogue PDF CNIG">catalogue<small>vignette CNIG</small></th>
+  <th class="render" title="Style XML CNIG d'origine rendu par QGIS">xml<small>rendu QGIS</small></th>
+  <th class="render" title="SLD produit par sg5-to-gpu depuis le style XML CNIG, rendu par GeoServer">SLD<small>rendu GeoServer</small></th>
+  <th>problème</th>
 </tr></thead>
 ${sections}
 </table>
@@ -148,7 +161,7 @@ const count = document.getElementById("count");
 function applyFilter() {
   const wanted = filter.value;
   let total = 0;
-  for (const section of document.querySelectorAll("tbody")) {
+  for (const section of document.querySelectorAll("tbody[data-section]")) {
     let shown = 0;
     for (const row of section.querySelectorAll("tr:not(.sec)")) {
       const types = row.dataset.types ? row.dataset.types.split(" ") : [];

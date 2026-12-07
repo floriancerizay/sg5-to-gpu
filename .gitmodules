@@ -3,3 +3,7 @@
 	url = https://github.com/cnigfr/DDU-SG5-SYMBOLISATION.git
 	branch = SYMBOLISATION
 	shallow = true
+[submodule "validator-config-gpu"]
+	path = validator-config-gpu
+	url = https://github.com/IGNF/validator-config-gpu.git
+	shallow = true

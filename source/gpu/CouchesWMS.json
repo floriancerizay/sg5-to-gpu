@@ -1,0 +1,303 @@
+[
+  {
+    "domaine": "du",
+    "nom": "mec",
+    "titre": "Mise en compatibilité",
+    "previsu": "yes",
+    "tables": ["mec"],
+    "resume": "Mise en compatibilité",
+    "keywords": ["planningCadastre", "usage des sols", "urbanisme"]
+  },
+  {
+    "domaine": "du",
+    "nom": "document",
+    "titre": "Emprise des documents d'urbanisme (petite échelle)",
+    "previsu": "yes",
+    "tables": ["document"],
+    "resume": "Emprise des Documents d'urbanisme (PLUi ,PLU, POS, CC) pour une visualisation à petite échelle de l’emprise et du type de document",
+    "keywords": ["planningCadastre", "usage des sols", "urbanisme", "document d'urbanisme"]
+  },
+  {
+    "domaine": "du",
+    "nom": "municipality",
+    "titre": "Communes au RNU",
+    "previsu": "no",
+    "tables": ["municipality"],
+    "resume": "Communes couvertes par le Règlement National d'Urbanisme (RNU)",
+    "keywords": ["planningCadastre", "usage des sols", "urbanisme"]
+  },
+  {
+    "domaine": "du",
+    "nom": "du",
+    "titre": "Documents d'urbanisme",
+    "previsu": "yes",
+    "resume": "PLU, POS, CC",
+    "keywords": ["planningCadastre", "usage des sols", "urbanisme", "document d'urbanisme"],
+    "childs": [
+      {
+        "nom": "info",
+        "titre": "Périmètres d'information",
+        "tables": ["info_surf_du", "info_lin_du", "info_pct_du"],
+        "resume": "Périmètres d'information des documents d'urbanisme"
+      },
+      {
+        "nom": "prescription",
+        "titre": "Prescriptions",
+        "tables": ["prescription_surf_du", "prescription_lin_du", "prescription_pct_du"],
+        "resume": "Prescriptions des documents d'urbanisme"
+      },
+      {
+        "nom": "zone_secteur",
+        "titre": "Zonages",
+        "tables": ["zone_urba_du", "secteur_cc_du"],
+        "resume": "Zonages des documents d'urbanisme"
+      }
+    ]
+  },
+  {
+    "domaine": "du",
+    "nom": "psmv",
+    "titre": "Plan de sauvegarde et de mise en valeur",
+    "resume": "PSMV",
+    "previsu": "yes",
+    "keywords": ["planningCadastre", "usage des sols", "urbanisme", "PSMV"],
+    "childs": [
+      {
+        "nom": "info_psmv",
+        "titre": "Périmètres d'information des PSMV",
+        "tables": ["info_surf_psmv", "info_lin_psmv", "info_pct_psmv"],
+        "resume": "Périmètres d'information des PSMV"
+      },
+      {
+        "nom": "prescription_psmv",
+        "titre": "Prescriptions des PSMV",
+        "tables": ["prescription_surf_psmv", "prescription_lin_psmv", "prescription_pct_psmv"],
+        "resume": "Prescriptions des PSMV"
+      },
+      {
+        "nom": "zone_secteur_psmv",
+        "titre": "Zonages des PSMV",
+        "tables": ["zone_urba_psmv", "secteur_cc_psmv"],
+        "resume": "Zonages des PSMV"
+      }
+    ]
+  },
+  {
+    "domaine": "sup",
+    "nom": "sup",
+    "titre": "Servitude d'Utilité Publique",
+    "previsu": "yes",
+    "resume": "Servitude d'Utilité Publique (toutes catégories)",
+    "keywords": ["planningCadastre", "usage des sols", "urbanisme", "SUP"],
+    "childs": [
+      {
+        "nom": "conservation_du_patrimoine",
+        "titre": "Conservation du patrimoine",
+        "childs": [
+          {
+            "nom": "patrimoine_naturel",
+            "titre": "Patrimoine naturel",
+            "childs": [
+              {
+                "nom": "forets",
+                "titre": "Forêts",
+                "tables": ["A1", "A7", "A8"]
+              },
+              {
+                "nom": "littoral",
+                "titre": "Littoral",
+                "tables": ["EL9"]
+              },
+              {
+                "nom": "eaux",
+                "titre": "Eaux",
+                "tables": ["A4", "AS1"]
+              },
+              {
+                "nom": "reserve_parc",
+                "titre": "Réserves naturelles et parcs",
+                "tables": ["AC3", "EL10"]
+              },
+              {
+                "nom": "agricole",
+                "titre": "Zones agricoles protégées",
+                "tables": ["A9", "A10"]
+              }
+            ]
+          },
+          {
+            "nom": "patrimoine_culturel",
+            "titre": "Patrimoine culturel",
+            "childs": [
+              {
+                "nom": "monument_historique",
+                "titre": "Monuments historiques",
+                "tables": ["AC1"]
+              },
+              {
+                "nom": "monument_naturel_site",
+                "titre": "Monuments naturels et sites",
+                "tables": ["AC2"]
+              },
+              {
+                "nom": "patrimoine_architectural",
+                "titre": "Patrimoine architectural et urbain",
+                "tables": ["AC4", "AC4BIS"]
+              }
+            ]
+          },
+          {
+            "nom": "patrimoine_sportif",
+            "titre": "Patrimoine sportif",
+            "tables": ["JS1"]
+          }
+        ]
+      },
+      {
+        "nom": "ressources_equipement",
+        "titre": "Ressources et équipements",
+        "childs": [
+          {
+            "nom": "energie",
+            "titre": "Energie",
+            "childs": [
+              {
+                "nom": "electricite",
+                "titre": "Electricité",
+                "tables": ["I4"]
+              },
+              {
+                "nom": "gaz",
+                "titre": "Gaz",
+                "tables": ["I5"]
+              },
+              {
+                "nom": "energie_hydraulique",
+                "titre": "Energie hydraulique",
+                "tables": ["I2"]
+              },
+              {
+                "nom": "chaleur_froid",
+                "titre": "Réseaux de chaleur et froid",
+                "tables": ["I9"]
+              }
+            ]
+          },
+          {
+            "nom": "mines_carrieres",
+            "titre": "Mines et carrières",
+            "tables": ["I6"]
+          },
+          {
+            "nom": "canalisation",
+            "titre": "Canalisations",
+            "childs": [
+              {
+                "nom": "gaz_hydrocarbures_produits_chimiques",
+                "titre": "Transport de gaz, hydrocarbures et produits chimiques",
+                "tables": ["I3"]
+              },
+              {
+                "nom": "assainissement",
+                "titre": "Eau et assainissement",
+                "tables": ["A2", "A3", "A5", "A6"]
+              }
+            ]
+          },
+          {
+            "nom": "communication",
+            "titre": "Communication",
+            "childs": [
+              {
+                "nom": "cours_d_eau",
+                "titre": "Cours d'eau",
+                "tables": ["EL3"]
+              },
+              {
+                "nom": "navigation_maritime",
+                "titre": "Navigation maritime",
+                "tables": ["EL8"]
+              },
+              {
+                "nom": "transport_ferroviaire",
+                "titre": "Transports ferroviaires ou guidés",
+                "tables": ["T1", "T3"]
+              },
+              {
+                "nom": "reseau_routier",
+                "titre": "Réseaux routiers",
+                "tables": ["EL5", "EL6", "EL7", "EL11"]
+              },
+              {
+                "nom": "circulation_aerienne",
+                "titre": "Circulation aérienne",
+                "tables": ["T4", "T5", "T5bis", "T6", "T7"]
+              },
+              {
+                "nom": "remontee_piste_ski",
+                "titre": "Remontées mécaniques et pistes de ski",
+                "tables": ["EL4", "T2"]
+              },
+              {
+                "nom": "associations",
+                "titre": "Associations syndicales",
+                "tables": ["A2", "A3", "A5", "A6"]
+              },
+              {
+                "nom": "transport_cable",
+                "titre": "Transport par câble en milieu urbain",
+                "tables": ["T9"]
+              }
+            ]
+          },
+          {
+            "nom": "telecommunication",
+            "titre": "Communications électroniques",
+            "tables": ["PT1", "PT2", "PT3"]
+          }
+        ]
+      },
+      {
+        "nom": "defense_nationale",
+        "titre": "Défense nationale",
+        "tables": ["AR1", "AR2", "AR3", "AR4", "AR5", "AR6"]
+      },
+      {
+        "nom": "salubrite_securite_publique",
+        "titre": "Salubrité et sécurité publique",
+        "childs": [
+          {
+            "nom": "salubrite_publique",
+            "titre": "Salubrité publique",
+            "childs": [
+              {
+                "nom": "cimetieres",
+                "titre": "Cimetières",
+                "tables": ["INT1"]
+              },
+              {
+                "nom": "conchylicoles",
+                "titre": "Etablissements conchylicoles",
+                "tables": ["AS2"]
+              }
+            ]
+          },
+          {
+            "nom": "securite_publique",
+            "titre": "Sécurité publique",
+            "tables": ["EL2BIS", "I1", "I7", "I10", "PM1", "PM1BIS", "PM2", "PM3", "PM4", "PM5", "PM6", "PM7", "PM8", "PM9"]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "domaine": "scot",
+    "nom": "scot",
+    "titre": "Schéma de Cohérence Territoriale",
+    "previsu": "yes",
+    "tables": ["scot"],
+    "resume": "Schéma de Cohérence Territoriale",
+    "keywords": ["planningCadastre", "usage des sols", "urbanisme", "SCOT"]
+  }
+]

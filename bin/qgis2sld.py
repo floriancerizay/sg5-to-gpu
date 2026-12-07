@@ -15,7 +15,7 @@ Couvre les couches présentes dans les styles CNIG, en reproduisant le rendu QGI
   CentroidFill      → PointSymbolizer (GeoServer place le picto au centroïde du polygone)
   SimpleMarker      → Mark (circle, square, triangle, star, cross, x ; diamond = carré tourné de 45° ;
                       line = shape://vertline), contour aux valeurs par défaut de QGIS
-  SvgMarker         → ExternalGraphic (SVG embarqué → data/svg, nommé d'après le code du symbole ;
+  SvgMarker         → ExternalGraphic (SVG embarqué → work/svg, nommé d'après le code du symbole ;
                       la taille QGIS est la largeur, la taille SLD la hauteur)
   FontMarker        → Mark ttf://Police#0xNN
   EllipseMarker     → SVG généré (rectangle, ellipse)

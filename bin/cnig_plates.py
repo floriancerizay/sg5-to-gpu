@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """
 2. Vignettes « rendu attendu » des catalogues PDF CNIG (<DOMAINE>/Catalogue_Symbolisation_CNIG_*.pdf),
-rattachées aux codes de data/cnig_index.json :
+rattachées aux codes de work/cnig_index.json :
 
   - fiches Prescriptions / Informations : vignette sous l'étiquette « tt-ss_nnn (SLP) », rattachée par la
     colonne `etiquette` des grilles CNIG (une fiche peut couvrir une plage de codes : « 15-00 à 98_001 ») ;
   - fiches Zonage : deux vignettes (≥ 1:2500 = _ge, < 1:2500 = _pe), une seule pour le PSMV ;
   - fiches SUP : dessin sous l'en-tête « A5|gen_XX|ass », rattaché aux « Symboles concernés ».
 
-Sorties : report/cnig/*.png (vignettes rattachées à un code), report/cnig/plates.json ({"domaine:code": "fichier"}).
+Sorties : result/report/cnig/*.png (vignettes rattachées à un code),
+result/report/cnig/plates.json ({"domaine:code": "fichier"}).
 Prérequis : poppler-utils (pdftoppm, pdftotext).
 """
 
